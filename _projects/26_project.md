@@ -51,7 +51,7 @@ I did the full design myself: 13 schematic sheets, footprint library, stack-up, 
     </div>
 </div>
 <div class="caption">
-    Left: length-matched DDR3L routing between the memory (left) and the SoC (centre). Right: the whole top copper layer, coloured by net class.
+    Left: length-matched DDR3L routing between the memory (left) and the SoC (centre). Right: the whole top copper layer, coloured by net.
 </div>
 
 ## Mechanical and Assembly
