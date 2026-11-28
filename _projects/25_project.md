@@ -2,8 +2,8 @@
 layout: page
 title: Virtual Fence Livestock Collar
 description: Precision-ranching collar that keeps cattle inside virtual boundaries, with LoRaWAN and cellular/satellite connectivity for remote rangelands
-importance: 1
-category: research
+importance: 2
+category: featured
 related_publications: false
 ---
 
