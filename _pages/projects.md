@@ -5,7 +5,7 @@ permalink: /projects/
 description: Hardware design projects and embedded systems solutions.
 nav: true
 nav_order: 2
-display_categories: [work, research]
+display_categories: [featured, work, research]
 horizontal: false
 ---
 
