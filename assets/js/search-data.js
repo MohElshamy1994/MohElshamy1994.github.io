@@ -143,7 +143,7 @@ ninja.data = [{
               window.location.href = "/projects/24_project/";
             },},{id: "projects-virtual-fence-livestock-collar",
           title: 'Virtual Fence Livestock Collar',
-          description: "Solar-powered GPS collar for cattle, built with NMSU&#39;s Precision Ranching team.",
+          description: "Solar-powered two-pod collar with LoRaWAN, GNSS and a high-voltage stimulus module.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/25_project/";
             },},{id: "projects-zynq-7000-system-on-module",
