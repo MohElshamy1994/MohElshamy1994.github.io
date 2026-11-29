@@ -76,7 +76,7 @@ Left pod v0.2.1 runs with the v0.2 right pod as a working collar. It is a focuse
 
 - **Data storage:** the 2 Gb SPI NAND replaced with a 4 Gb SLC SD NAND, a managed flash with its own controller for error correction and wear levelling.
 - **USB-C:** 5.1 kΩ pull-downs on both CC pins, so USB-C chargers detect the pod as a power sink.
-- **USB filtering:** the USB common-mode choke changed, as planned in the review notes.
+- **USB filtering:** the USB common-mode choke changed.
 - **Simplification:** the separate temperature sensor removed, and the last passives moved off the bottom side, which now carries only the four connectors.
 - **Bring-up notes for the next spin:** one resistor with the wrong part number in the assembly BOM, and a reversed battery connector.
 
@@ -107,24 +107,6 @@ Left pod v0.2.1 runs with the v0.2 right pod as a working collar. It is a focuse
 <div class="caption">
     Left pod v0.2.1: top, 3D view and bottom. The SD NAND sits below the radio module, next to the LORA label.
 </div>
-
-<details>
-<summary><b>Show all four copper layers</b></summary>
-<div class="row">
-    <div class="col-6 col-md-3 mt-3">
-        {% include figure.liquid loading="lazy" path="assets/img/vf-collar/v021/left-L1.jpg" title="Left pod v0.2.1 L1" class="img-fluid rounded z-depth-1" zoomable=true caption="<b>L1 · Signal (top).</b> Components and most of the routing." %}
-    </div>
-    <div class="col-6 col-md-3 mt-3">
-        {% include figure.liquid loading="lazy" path="assets/img/vf-collar/v021/left-L2.jpg" title="Left pod v0.2.1 L2" class="img-fluid rounded z-depth-1" zoomable=true caption="<b>L2 · Ground.</b> Solid reference plane." %}
-    </div>
-    <div class="col-6 col-md-3 mt-3">
-        {% include figure.liquid loading="lazy" path="assets/img/vf-collar/v021/left-L3.jpg" title="Left pod v0.2.1 L3" class="img-fluid rounded z-depth-1" zoomable=true caption="<b>L3 · Power.</b> Supply plane." %}
-    </div>
-    <div class="col-6 col-md-3 mt-3">
-        {% include figure.liquid loading="lazy" path="assets/img/vf-collar/v021/left-L4.jpg" title="Left pod v0.2.1 L4" class="img-fluid rounded z-depth-1" zoomable=true caption="<b>L4 · Signal (bottom).</b> Power and signal routing." %}
-    </div>
-</div>
-</details>
 
 #### In the Enclosure
 
@@ -175,24 +157,6 @@ v0.2 works through the review list I kept on the v0.1 schematics. Each item on t
     Left pod v0.2: top, 3D view and bottom. Only the two pod-to-pod connectors and the battery and temperature-sensor connectors remain on the bottom.
 </div>
 
-<details>
-<summary><b>Show all four copper layers</b></summary>
-<div class="row">
-    <div class="col-6 col-md-3 mt-3">
-        {% include figure.liquid loading="lazy" path="assets/img/vf-collar/v02/left-L1.jpg" title="Left pod v0.2 L1" class="img-fluid rounded z-depth-1" zoomable=true caption="<b>L1 · Signal (top).</b> Components and most of the routing." %}
-    </div>
-    <div class="col-6 col-md-3 mt-3">
-        {% include figure.liquid loading="lazy" path="assets/img/vf-collar/v02/left-L2.jpg" title="Left pod v0.2 L2" class="img-fluid rounded z-depth-1" zoomable=true caption="<b>L2 · Ground.</b> Solid reference plane." %}
-    </div>
-    <div class="col-6 col-md-3 mt-3">
-        {% include figure.liquid loading="lazy" path="assets/img/vf-collar/v02/left-L3.jpg" title="Left pod v0.2 L3" class="img-fluid rounded z-depth-1" zoomable=true caption="<b>L3 · Power.</b> Supply plane." %}
-    </div>
-    <div class="col-6 col-md-3 mt-3">
-        {% include figure.liquid loading="lazy" path="assets/img/vf-collar/v02/left-L4.jpg" title="Left pod v0.2 L4" class="img-fluid rounded z-depth-1" zoomable=true caption="<b>L4 · Signal (bottom).</b> Power and signal routing." %}
-    </div>
-</div>
-</details>
-
 #### Right Pod v0.2
 
 - **Parts on one side:** everything except four connectors moved to the top side (43 of 47 parts).
@@ -223,24 +187,6 @@ v0.2 works through the review list I kept on the v0.1 schematics. Each item on t
 <div class="caption">
     Right pod v0.2: top, 3D view and bottom. The bottom now carries only the connectors.
 </div>
-
-<details>
-<summary><b>Show all four copper layers</b></summary>
-<div class="row">
-    <div class="col-6 col-md-3 mt-3">
-        {% include figure.liquid loading="lazy" path="assets/img/vf-collar/v02/right-L1.jpg" title="Right pod v0.2 L1" class="img-fluid rounded z-depth-1" zoomable=true caption="<b>L1 · Signal (top).</b> High-voltage copper inside the isolated zone." %}
-    </div>
-    <div class="col-6 col-md-3 mt-3">
-        {% include figure.liquid loading="lazy" path="assets/img/vf-collar/v02/right-L2.jpg" title="Right pod v0.2 L2" class="img-fluid rounded z-depth-1" zoomable=true caption="<b>L2 · Ground.</b> Pulled back from the high-voltage zone." %}
-    </div>
-    <div class="col-6 col-md-3 mt-3">
-        {% include figure.liquid loading="lazy" path="assets/img/vf-collar/v02/right-L3.jpg" title="Right pod v0.2 L3" class="img-fluid rounded z-depth-1" zoomable=true caption="<b>L3 · Ground and power.</b>" %}
-    </div>
-    <div class="col-6 col-md-3 mt-3">
-        {% include figure.liquid loading="lazy" path="assets/img/vf-collar/v02/right-L4.jpg" title="Right pod v0.2 L4" class="img-fluid rounded z-depth-1" zoomable=true caption="<b>L4 · Signal (bottom).</b> Control and power lines routed around the zone." %}
-    </div>
-</div>
-</details>
 
 ### v0.1: First Prototype
 
@@ -297,52 +243,6 @@ v0.2 works through the review list I kept on the v0.1 schematics. Each item on t
 <div class="caption">
     Right pod v0.1: the isolated high-voltage zone with the two electrodes, the storage capacitor and the transformer.
 </div>
-
-<details>
-<summary><b>Show all four copper layers: left pod</b></summary>
-<div class="row">
-    <div class="col-6 col-md-3 mt-3">
-        {% include figure.liquid loading="lazy" path="assets/img/vf-collar/v01/left-L1.jpg" title="Left pod v0.1 L1" class="img-fluid rounded z-depth-1" zoomable=true caption="<b>L1 · Signal (top).</b> Components and most of the routing." %}
-    </div>
-    <div class="col-6 col-md-3 mt-3">
-        {% include figure.liquid loading="lazy" path="assets/img/vf-collar/v01/left-L2.jpg" title="Left pod v0.1 L2" class="img-fluid rounded z-depth-1" zoomable=true caption="<b>L2 · Ground.</b> Solid reference plane." %}
-    </div>
-    <div class="col-6 col-md-3 mt-3">
-        {% include figure.liquid loading="lazy" path="assets/img/vf-collar/v01/left-L3.jpg" title="Left pod v0.1 L3" class="img-fluid rounded z-depth-1" zoomable=true caption="<b>L3 · Power.</b> Supply plane." %}
-    </div>
-    <div class="col-6 col-md-3 mt-3">
-        {% include figure.liquid loading="lazy" path="assets/img/vf-collar/v01/left-L4.jpg" title="Left pod v0.1 L4" class="img-fluid rounded z-depth-1" zoomable=true caption="<b>L4 · Signal (bottom).</b> Power and signal routing." %}
-    </div>
-</div>
-</details>
-
-<details>
-<summary><b>Show all four copper layers: right pod</b></summary>
-<div class="row">
-    <div class="col-6 col-md-3 mt-3">
-        {% include figure.liquid loading="lazy" path="assets/img/vf-collar/v01/right-L1.jpg" title="Right pod v0.1 L1" class="img-fluid rounded z-depth-1" zoomable=true caption="<b>L1 · Signal (top).</b> High-voltage copper inside the isolated zone." %}
-    </div>
-    <div class="col-6 col-md-3 mt-3">
-        {% include figure.liquid loading="lazy" path="assets/img/vf-collar/v01/right-L2.jpg" title="Right pod v0.1 L2" class="img-fluid rounded z-depth-1" zoomable=true caption="<b>L2 · Ground.</b> Pulled back from the high-voltage zone." %}
-    </div>
-    <div class="col-6 col-md-3 mt-3">
-        {% include figure.liquid loading="lazy" path="assets/img/vf-collar/v01/right-L3.jpg" title="Right pod v0.1 L3" class="img-fluid rounded z-depth-1" zoomable=true caption="<b>L3 · Ground and power.</b>" %}
-    </div>
-    <div class="col-6 col-md-3 mt-3">
-        {% include figure.liquid loading="lazy" path="assets/img/vf-collar/v01/right-L4.jpg" title="Right pod v0.1 L4" class="img-fluid rounded z-depth-1" zoomable=true caption="<b>L4 · Signal (bottom).</b> Control and power lines routed around the zone." %}
-    </div>
-</div>
-</details>
-
-#### Review Notes Carried into v0.2
-
-I kept a running list of changes on the v0.1 schematics during review:
-
-- **GNSS performance:** the patch antenna needs about 50 x 50 mm of ground plane, and the traces around the GNSS module should move to an inner layer.
-- **LoRa antenna:** add an on-board PCB antenna with a matching network.
-- **Fixes:** two MCU pins swapped during layout, the I/O-expander pin map, connector hole sizes, battery-connector orientation, the buzzer footprint, and a polarity mark on the high-voltage capacitor.
-- **Manufacturing:** stencil fiducials, easier-to-source connectors, pogo-pin pads for the solar panel, and all right-pod parts on one side for single-sided assembly.
-- **Sensing:** keep small parts away from the IMU.
 
 ## Where the Design Is Heading
 
