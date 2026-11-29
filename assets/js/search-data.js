@@ -141,9 +141,9 @@ ninja.data = [{
           description: "AVR, PIC, Arduino and ARM teaching platform on a robot chassis.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/24_project/";
-            },},{id: "projects-",
-          title: '',
-          description: "",
+            },},{id: "projects-virtual-fence-livestock-collar",
+          title: 'Virtual Fence Livestock Collar',
+          description: "Solar-powered two-pod collar with LoRaWAN, GNSS and a high-voltage stimulus module: hardware and firmware.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/25_project/";
             },},{id: "projects-zynq-7000-system-on-module",
