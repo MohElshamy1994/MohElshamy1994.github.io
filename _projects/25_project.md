@@ -5,6 +5,7 @@ description: Solar-powered two-pod collar with LoRaWAN, GNSS and a high-voltage 
 img: assets/img/vf-collar/thumb.jpg
 importance: 2
 category: featured
+published: false
 related_publications: false
 ---
 
