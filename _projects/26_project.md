@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Zynq-7000 System-on-Module
-description: 10-layer high-speed SoM with a Zynq-7000 SoC, DDR3L, eMMC, QSPI, Gigabit Ethernet and USB 2.0 HS on a 90 x 60 mm board
+description: 10-layer high-speed SoM: Zynq-7000, DDR3L, eMMC, Gigabit Ethernet, USB 2.0.
 img: assets/img/zynq-som/top-3d.jpg
 importance: 1
 category: featured

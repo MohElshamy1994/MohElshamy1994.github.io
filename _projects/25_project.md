@@ -1,8 +1,8 @@
 ---
 layout: page
 title: Virtual Fence Livestock Collar
-description: Solar-powered two-pod collar that keeps cattle inside virtual boundaries, with LoRaWAN, GNSS and an on-collar stimulus module
-img: assets/img/vf-collar/v021/left-top.jpg
+description: Solar-powered two-pod collar with LoRaWAN, GNSS and a high-voltage stimulus module.
+img: assets/img/vf-collar/thumb.jpg
 importance: 2
 category: featured
 related_publications: false

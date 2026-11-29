@@ -1,14 +1,14 @@
 ---
 layout: page
-title: Digital PID Controller — Hardware in the Loop & Standalone
-description: DC motor speed control using two approaches — MATLAB-based hardware-in-the-loop PID and a fully standalone from-scratch PID algorithm running entirely on Arduino, both with quadrature encoder feedback and no library dependencies
+title: Digital PID Motor Control
+description: Hardware-in-the-loop and standalone PID with encoder feedback on Arduino.
 img: assets/img/12- Digital PID - Hardware in the loop/4.jpg
 importance: 14
 category: work
 related_publications: false
 ---
 
-## Project Overview
+## Overview
 
 This project demonstrates **two complete implementations** of a digital PID speed controller for a DC motor with quadrature encoder feedback — both developed from scratch without any Arduino PID library:
 
@@ -20,17 +20,15 @@ Both implementations share the same modular code architecture and were validated
 
 <div class="row justify-content-sm-center">
     <div class="col-sm-6 mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/12- Digital PID - Hardware in the loop/1.jpg" title="Hardware Test Rig — Arduino Mega, Cytron MDD10A, DC Motor with Encoder" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/12- Digital PID - Hardware in the loop/1.jpg" title="Hardware Test Rig — Arduino Mega, Cytron MDD10A, DC Motor with Encoder" class="img-fluid rounded z-depth-1" zoomable=true %}
     </div>
     <div class="col-sm-6 mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/12- Digital PID - Hardware in the loop/2.jpg" title="Full Setup with External Power Supply" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/12- Digital PID - Hardware in the loop/2.jpg" title="Full Setup with External Power Supply" class="img-fluid rounded z-depth-1" zoomable=true %}
     </div>
 </div>
 <div class="caption">
     Hardware platform: Arduino Mega + Cytron MDD10A dual-channel motor driver + DC geared motor with quadrature encoder, connected to PC for HIL testing and standalone validation.
 </div>
-
----
 
 ## Implementation 1 — Hardware in the Loop (MATLAB PID)
 
@@ -45,17 +43,15 @@ This allows fast gain tuning (Kp, Ki, Kd) and instant step response visualizatio
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/12- Digital PID - Hardware in the loop/3.jpg" title="HIL — Multi-Setpoint Response (1000 then 500)" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid path="assets/img/12- Digital PID - Hardware in the loop/3.jpg" title="HIL — Multi-Setpoint Response (1000 then 500)" class="img-fluid rounded z-depth-1" zoomable=true %}
     </div>
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/12- Digital PID - Hardware in the loop/Picture10.jpg" title="HIL — Steady-State Speed Profile" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid path="assets/img/12- Digital PID - Hardware in the loop/Picture10.jpg" title="HIL — Steady-State Speed Profile" class="img-fluid rounded z-depth-1" zoomable=true %}
     </div>
 </div>
 <div class="caption">
     HIL results — multi-setpoint step response tracking from 1000 to 500 counts (left); steady-state speed showing flat, stable output with minimal ripple (right). Orange = setpoint, Blue = actual speed.
 </div>
-
----
 
 ## Implementation 2 — Standalone Arduino PID
 
@@ -68,14 +64,12 @@ In this mode, **the full PID algorithm runs on the Arduino**:
 
 <div class="row justify-content-sm-center">
     <div class="col-sm-8 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/12- Digital PID - Hardware in the loop/4.jpg" title="Standalone Arduino PID — Clean Step Response (0 to 1000)" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid path="assets/img/12- Digital PID - Hardware in the loop/4.jpg" title="Standalone Arduino PID — Clean Step Response (0 to 1000)" class="img-fluid rounded z-depth-1" zoomable=true %}
     </div>
 </div>
 <div class="caption">
     Standalone Arduino PID step response — speed ramps from 0 to setpoint 1000 with minimal overshoot (~2.5%) and fast settling (~3 seconds). Orange = setpoint, Blue = actual speed.
 </div>
-
----
 
 ## PID Algorithm (From Scratch — No Library)
 
@@ -86,8 +80,6 @@ Both implementations use the same positional PID form:
 - **Derivative**: `Kd × (e(t) − e(t−1)) / dt` — on error to avoid derivative kick on setpoint change
 
 Encoder speed: quadrature A/B phase signals read via hardware interrupts, counts measured per fixed time window.
-
----
 
 ## Hardware Setup
 
@@ -100,8 +92,6 @@ Encoder speed: quadrature A/B phase signals read via hardware interrupts, counts
 | PC + MATLAB           | HIL mode only — PID computation and real-time plotting     |
 | External Power Supply | Separate motor power rail                                  |
 
----
-
 ## Results
 
 | Metric                  | HIL (MATLAB PID) | Standalone (Arduino PID) |
@@ -111,14 +101,3 @@ Encoder speed: quadrature A/B phase signals read via hardware interrupts, counts
 | Steady-state error      | Near zero        | Near zero                |
 | Multi-setpoint tracking | ✅ Validated     | ✅ Validated             |
 | PC required at runtime  | Yes (MATLAB)     | No — fully autonomous    |
-
----
-
-## Key Achievements
-
-✅ Two complete PID implementations — MATLAB HIL and fully standalone on Arduino  
-✅ All PID math written from scratch — no Arduino or MATLAB PID toolbox libraries  
-✅ Interrupt-driven quadrature encoder for accurate real-time speed feedback  
-✅ Anti-windup protection for stable control across setpoint changes  
-✅ Clean step response with minimal overshoot and near-zero steady-state error  
-✅ Modular, reusable architecture applicable to any DC motor control application

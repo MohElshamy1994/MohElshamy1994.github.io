@@ -17,39 +17,39 @@ selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 
 announcements:
-  enabled: true # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
+  enabled: false
+  scrollable: true
+  limit: 5
 
 latest_posts:
   enabled: false
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+  scrollable: true
+  limit: 3
 ---
 
-## About Me
+I design electronics from schematic to assembled, tested hardware: multi-layer and high-speed PCBs, RF and IoT devices, battery and solar power, and the firmware that brings them up. I have 8+ years of hardware experience and am finishing a Ph.D. in Electrical and Computer Engineering at NMSU (expected May 2027).
 
-I am a hardware design engineer with 8+ years of experience taking electronics from schematic to assembled, tested hardware, and a Ph.D. candidate in Electrical and Computer Engineering at New Mexico State University (expected May 2027). I am a U.S. permanent resident and open to full-time **hardware design, embedded hardware, and RF/IoT** roles in the United States.
+I am a U.S. permanent resident, open to full-time **hardware design, embedded hardware, and RF/IoT** roles in the United States.
 
-## What I Build
+## What I Do
 
-- **PCB design:** schematic capture and multi-layer layout in Altium Designer (up to 10 layers), stack-up, controlled impedance, length matching, power integrity, and DFM for SMT assembly.
-- **High-speed digital:** a Zynq-7000 system-on-module with DDR3L, eMMC, QSPI flash, USB 2.0 HS, and Ethernet.
-- **RF and IoT:** LoRaWAN (Semtech SX1262, ChirpStack), LTE-M/NB-IoT and satellite NTN on Nordic nRF series devices, PCB antenna integration, and matching-network tuning with a VNA.
-- **Power and motor control:** battery charging and management, MPPT solar chargers, DC-AC inverters, MOSFET motor drivers, and PID control.
-- **Firmware:** C/C++ on ARM, Nordic nRF (Zephyr / nRF Connect SDK), ESP32, PIC, and AVR; Python test automation.
-- **Build and test:** stencil printing, pick-and-place, reflow profiling, SMD rework, and 3D-printed enclosures; oscilloscopes, logic analyzers, VNA, and electronic loads.
+- **PCB design:** Altium Designer, up to 10 layers, controlled impedance, length matching, power integrity, DFM.
+- **RF and IoT:** LoRaWAN, LTE-M/NB-IoT and satellite NTN on Nordic nRF, PCB antennas tuned with a VNA.
+- **Power:** battery charging and management, MPPT solar, DC-AC inverters, motor drivers.
+- **Firmware and test:** C/C++ on ARM, Zephyr, ESP32, PIC, AVR; in-house SMT assembly and bring-up.
 
-## Current Work
+## Featured Projects
 
-On NMSU's **Precision Ranching** team I design the electronics for a **virtual fence livestock collar**: schematic and PCB, power management, LoRaWAN and cellular/satellite connectivity, firmware, and an in-house SMT assembly workflow.
+{% include featured_projects.liquid %}
 
-My Ph.D. research applies **machine learning to SoC power and thermal modeling** and hardware security. I build physics-informed and clustering-based models that estimate per-core power from thermal sensors, validated on an NVIDIA Jetson Xavier AGX, and have 14 peer-reviewed publications.
+See all 21 projects on the [projects page]({{ '/projects/' | relative_url }}).
 
-Selected designs are on the [projects page]({{ '/projects/' | relative_url }}), and the full record is on the [CV page]({{ '/cv/' | relative_url }}).
+## Now
 
-## Background
+On NMSU's **Precision Ranching** team I design the electronics for a virtual fence livestock collar. My Ph.D. research uses machine learning for SoC power and thermal modeling and hardware security, with 14 peer-reviewed publications.
 
-Before NMSU I was a Senior Hardware Design Engineer at Tatweer Middle East & Africa in Abu Dhabi, where I designed vehicle telematics units for police cars and solar MPPT controllers for roadside radar systems. Earlier I ran the Multi-Layer PCB Laboratory at the Egyptian Armed Forces Research Center, taught electronics and PCB-design labs at Menoufia University, and designed industrial and IoT boards as a freelancer.
+## Before
 
-I hold an M.Sc. in Electrical and Computer Engineering from NMSU (2026), and an M.Sc. and B.Sc. in Industrial Electronics and Control Engineering from Menoufia University, Egypt.
+Senior Hardware Design Engineer at Tatweer Middle East & Africa (Abu Dhabi): vehicle telematics for police cars and solar MPPT controllers for roadside radar. Earlier: ran the multi-layer PCB laboratory at the Egyptian Armed Forces Research Center, taught electronics and PCB labs at Menoufia University, and designed industrial and IoT boards as a freelancer.
+
+M.Sc. in ECE, NMSU (2026). M.Sc. and B.Sc. in Industrial Electronics and Control Engineering, Menoufia University, Egypt. Full details on the [CV page]({{ '/cv/' | relative_url }}).
