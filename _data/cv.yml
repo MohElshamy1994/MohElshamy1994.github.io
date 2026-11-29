@@ -173,21 +173,6 @@
         - LTspice, Proteus, Multisim, Simulink, LabVIEW
         - Git, Docker, Linux
 
-- title: Honors and Certifications
-  type: time_table
-  contents:
-    - year: 2023
-      items:
-        - Runner-up, NMSU Data Mining Contest (97% accuracy in customer query intent classification)
-    - year: 2011-2016
-      items:
-        - Dean's List of Honor, Menoufia University
-    - year: Certifications
-      items:
-        - Deep Learning Specialization (Coursera)
-        - TensorFlow Developer Specialization (Coursera)
-        - High-Level Synthesis for FPGA (Udemy)
-
 - title: Relevant Coursework
   type: list
   contents:
