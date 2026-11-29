@@ -172,12 +172,3 @@
       items:
         - LTspice, Proteus, Multisim, Simulink, LabVIEW
         - Git, Docker, Linux
-
-- title: Relevant Coursework
-  type: list
-  contents:
-    - Hardware and Software Co-design, Computer Architecture, Analog VLSI Design
-    - Hardware Security and Trust, Random Signal Analysis, Data Mining
-    - Power Electronics, Digital Logic Design, Microprocessors and Interfacing
-    - VLSI I, Digital Signal Processing, ASIC Design
-    - Artificial Intelligence I, ARM SoC Design
