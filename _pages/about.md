@@ -46,7 +46,7 @@ See all 21 projects on the [projects page]({{ '/projects/' | relative_url }}).
 
 ## Now
 
-On NMSU's **Precision Ranching** team I design the electronics for a virtual fence livestock collar. My Ph.D. research uses machine learning for SoC power and thermal modeling and hardware security, with 14 peer-reviewed publications.
+On NMSU's **Precision Ranching** team I develop the hardware and firmware for a virtual fence livestock collar. My Ph.D. research uses machine learning for SoC power and thermal modeling and hardware security, with 14 peer-reviewed publications.
 
 ## Before
 

@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Virtual Fence Livestock Collar
-description: Solar-powered two-pod collar with LoRaWAN, GNSS and a high-voltage stimulus module.
+description: Solar-powered two-pod collar with LoRaWAN, GNSS and a high-voltage stimulus module: hardware and firmware.
 img: assets/img/vf-collar/thumb.jpg
 importance: 2
 category: featured
@@ -10,7 +10,7 @@ related_publications: false
 
 ## Project Overview
 
-As part of NMSU's **Precision Ranching** team, I am developing the hardware for a **virtual fence livestock collar**. The collar tracks each animal's position and gives a cue when it approaches a boundary drawn on a map, so ranchers can manage grazing without building or moving physical fences.
+As part of NMSU's **Precision Ranching** team, I am developing the hardware and the firmware for a **virtual fence livestock collar**. The collar tracks each animal's position and gives a cue when it approaches a boundary drawn on a map, so ranchers can manage grazing without building or moving physical fences.
 
 The main engineering challenge is connectivity: Southwestern rangelands often have no cellular coverage, so the collar combines a long-range LoRaWAN link with a cellular/satellite fallback.
 
@@ -360,4 +360,8 @@ Later revisions move from the pre-certified module to a design that can also rea
 
 ## My Role
 
-I lead the collar's electronics: system architecture, schematic capture and PCB layout for both pods, the high-voltage stimulus design, radio and antenna integration, power design, bench testing, and the path toward a manufacturable, certifiable product.
+I develop the collar's hardware and firmware:
+
+- **Hardware:** system architecture, schematic capture and PCB layout for both pods, the high-voltage stimulus design, radio and antenna integration, power design, and the path toward a manufacturable, certifiable product.
+- **Firmware:** the embedded firmware on the collar's microcontroller with Zephyr RTOS: sensor and GNSS drivers, low-power sleep and wake scheduling, the stimulus control, and the LoRaWAN and cellular/satellite links, plus the LoRaWAN gateways and network server.
+- **Test:** board bring-up, bench testing and field trials for every revision.
