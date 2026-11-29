@@ -99,6 +99,18 @@ Left pod v0.2.1 runs with the v0.2 right pod as a working collar. It is a focuse
 - **Bring-up notes for the next spin:** one resistor with the wrong part number in the assembly BOM, and a reversed battery connector.
 
 <div class="row">
+    <div class="col-sm-7 mt-3 mt-md-0">
+        {% include figure.liquid loading="lazy" path="assets/img/vf-collar/photos/v021-pair-photo.jpg" title="Left pod v0.2.1 and right pod v0.2 connected" class="img-fluid rounded z-depth-1" zoomable=true %}
+    </div>
+    <div class="col-sm-5 mt-3 mt-md-0">
+        {% include figure.liquid loading="lazy" path="assets/img/vf-collar/photos/v021-left-photo-powered.jpg" title="Left pod v0.2.1 running on battery" class="img-fluid rounded z-depth-1" zoomable=true %}
+    </div>
+</div>
+<div class="caption">
+    On the bench. Left: left pod v0.2.1 and right pod v0.2 joined by the pod-to-pod harness. Right: left pod v0.2.1 running from a Li-ion battery, with its BLE antenna fitted and the status LED on.
+</div>
+
+<div class="row">
     <div class="col-sm-4 mt-3 mt-md-0">
         {% include figure.liquid loading="lazy" path="assets/img/vf-collar/v021/left-top.jpg" title="Left pod v0.2.1, top" class="img-fluid rounded z-depth-1" zoomable=true %}
     </div>
@@ -131,6 +143,28 @@ Left pod v0.2.1 runs with the v0.2 right pod as a working collar. It is a focuse
     </div>
 </div>
 </details>
+
+#### In the Enclosure
+
+<div class="row">
+    <div class="col-sm-6 mt-3 mt-md-0">
+        {% include figure.liquid loading="lazy" path="assets/img/vf-collar/photos/enclosure-black-pair.jpg" title="Two collars in the black enclosure" class="img-fluid rounded z-depth-1" zoomable=true %}
+    </div>
+    <div class="col-sm-6 mt-3 mt-md-0">
+        {% include figure.liquid loading="lazy" path="assets/img/vf-collar/photos/enclosure-black-hand1.jpg" title="Collar held in hand" class="img-fluid rounded z-depth-1" zoomable=true %}
+    </div>
+</div>
+<div class="row">
+    <div class="col-sm-6 mt-3">
+        {% include figure.liquid loading="lazy" path="assets/img/vf-collar/photos/enclosure-black-desk.jpg" title="Collar bottom covers and solar side" class="img-fluid rounded z-depth-1" zoomable=true %}
+    </div>
+    <div class="col-sm-6 mt-3">
+        {% include figure.liquid loading="lazy" path="assets/img/vf-collar/photos/enclosure-black-hand2.jpg" title="Collar held in hand, angled view" class="img-fluid rounded z-depth-1" zoomable=true %}
+    </div>
+</div>
+<div class="caption">
+    Collars with the v0.2-generation boards in the black 3D-printed enclosure. Each pod sits under its own solar panel, and the two pods are joined by a flexible neck that carries the pod-to-pod cables and the strap. Bottom left: the screwed-on bottom covers of one collar next to the solar side of another.
+</div>
 
 ### v0.2: Second Revision
 
@@ -184,6 +218,15 @@ v0.2 works through the review list I kept on the v0.1 schematics. Each item on t
 - **Fixes from v0.1:** the buzzer footprint, and an input capacitor swapped for one in stock.
 - **Manufacturing:** stencil fiducials, and easier-to-source connectors that match the left pod.
 
+<div class="row justify-content-sm-center">
+    <div class="col-sm-5 mt-3 mt-md-0">
+        {% include figure.liquid loading="lazy" path="assets/img/vf-collar/photos/v02-right-photo.jpg" title="Assembled right pod v0.2" class="img-fluid rounded z-depth-1" zoomable=true %}
+    </div>
+</div>
+<div class="caption">
+    The assembled right pod v0.2 with its pod-to-pod harness: the flyback transformer, storage capacitor and output transistor sit inside the HIGH VOLTAGE zone.
+</div>
+
 <div class="row">
     <div class="col-sm-4 mt-3 mt-md-0">
         {% include figure.liquid loading="lazy" path="assets/img/vf-collar/v02/right-top.jpg" title="Right pod v0.2, top" class="img-fluid rounded z-depth-1" zoomable=true %}
@@ -220,6 +263,33 @@ v0.2 works through the review list I kept on the v0.1 schematics. Each item on t
 ### v0.1: First Prototype
 
 <div class="row">
+    <div class="col-sm-4 mt-3 mt-md-0">
+        {% include figure.liquid loading="lazy" path="assets/img/vf-collar/photos/v01-left-photo-top.jpg" title="Assembled left pod v0.1, top" class="img-fluid rounded z-depth-1" zoomable=true %}
+    </div>
+    <div class="col-sm-4 mt-3 mt-md-0">
+        {% include figure.liquid loading="lazy" path="assets/img/vf-collar/photos/v01-left-photo-bottom.jpg" title="Assembled left pod v0.1, bottom" class="img-fluid rounded z-depth-1" zoomable=true %}
+    </div>
+    <div class="col-sm-4 mt-3 mt-md-0">
+        {% include figure.liquid loading="lazy" path="assets/img/vf-collar/photos/v01-left-photo-gnss.jpg" title="Left pod v0.1 close-up" class="img-fluid rounded z-depth-1" zoomable=true %}
+    </div>
+</div>
+<div class="caption">
+    The assembled left pod v0.1: top, bottom with the buzzer, and a close-up of the RAK4630 and the SAM-M10Q GNSS module.
+</div>
+
+<div class="row">
+    <div class="col-sm-4 mt-3">
+        {% include figure.liquid loading="lazy" path="assets/img/vf-collar/photos/v01-enclosure-field.jpg" title="v0.1 collar outdoors" class="img-fluid rounded z-depth-1" zoomable=true %}
+    </div>
+    <div class="col-sm-8 mt-3">
+        {% include figure.liquid loading="lazy" path="assets/img/vf-collar/photos/v01-enclosure-bench.jpg" title="v0.1 collar on the bench" class="img-fluid rounded z-depth-1" zoomable=true %}
+    </div>
+</div>
+<div class="caption">
+    v0.1 in the first gray 3D-printed enclosure. Left: opened on the grass outdoors, with an external Laird FlexPIFA LoRa antenna. Right: on the bench, connected to an nRF development kit for programming.
+</div>
+
+<div class="row">
     <div class="col-6 col-md-3 mt-3 mt-md-0">
         {% include figure.liquid loading="lazy" path="assets/img/vf-collar/v01/left-top.jpg" title="Left pod v0.1, top" class="img-fluid rounded z-depth-1" zoomable=true %}
     </div>
@@ -234,7 +304,7 @@ v0.2 works through the review list I kept on the v0.1 schematics. Each item on t
     </div>
 </div>
 <div class="caption">
-    v0.1, the first complete collar. From left: left pod top and bottom, right pod top and bottom. On the right pod, half of the parts sat on the bottom side.
+    The v0.1 design in 3D. From left: left pod top and bottom, right pod top and bottom. On the right pod, half of the parts sat on the bottom side.
 </div>
 
 <div class="row justify-content-sm-center">
@@ -304,7 +374,7 @@ Later revisions move from the RAK4630 to a design that can also reach satellites
 ## Prototyping & Manufacturing
 
 - In-house **SMT assembly** with custom reflow profiles (SAC305)
-- **3D-printed enclosures**: flexible resin for prototypes, TPU as the production target for a rugged, animal-safe fit
+- **3D-printed enclosures**: a gray enclosure for v0.1 and a black enclosure for the v0.2 generation, with a solar panel on each pod; flexible resin for prototypes, with TPU as the production target for a rugged, animal-safe fit
 
 ## My Role
 
