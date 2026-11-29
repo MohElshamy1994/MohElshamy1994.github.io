@@ -3,164 +3,196 @@
   contents:
     - name: Full Name
       value: Mohamed Elshamy
+    - name: Title
+      value: Hardware Design Engineer · Ph.D. Candidate in ECE
+    - name: Location
+      value: Las Cruces, NM, USA
     - name: Email
       value: elshamy@nmsu.edu
-    - name: Phone
-      value: +1-575-639-8399
-    - name: Address
-      value: 520 Sweet Avenue, Las Cruces, NM 88001
     - name: Status
-      value: U.S. Permanent Resident (Green Card)
+      value: U.S. Permanent Resident
+    - name: LinkedIn
+      value: <a href="https://www.linkedin.com/in/moh-elshamy/">linkedin.com/in/moh-elshamy</a>
+    - name: Google Scholar
+      value: <a href="https://scholar.google.com/citations?user=OIW1wDYAAAAJ">14 peer-reviewed publications</a>
 
-- title: Education
-  type: time_table
+- title: Summary
+  type: list
   contents:
-    - title: PhD in Electrical and Computer Engineering (ECE)
-      institution: New Mexico State University (NMSU), Las Cruces, NM, USA
-      year: 2024 - 2027 (Expected)
-      description:
-        - Major Electrical and Computer Engineering
-        - CGPA 4.00/4.00
-        - Research SoC Power and Thermal Modeling, Power Management, Hardware Performance Optimization
-
-    - title: Master of Science (MSc.) in Electrical and Computer Engineering (ECE)
-      institution: New Mexico State University (NMSU), Las Cruces, NM, USA
-      year: 2024 - 2026
-      description:
-        - Major Electrical and Computer Engineering
-        - CGPA 4.00/4.00
-
-    - title: Master of Science (MSc.) in Power Electronics and Control Engineering
-      institution: Menoufia University, Shebeen, Menoufia, Egypt
-      year: 2020 - 2022
-      description:
-        - Major Power Electronics and Control Engineering
-        - CGPA 4.00/4.00
-
-    - title: Preparatory Year for M.Sc. Degree
-      institution: Menoufia University, Shebeen, Menoufia, Egypt
-      year: 2019 - 2020
-      description:
-        - Major Power Electronics and Control Engineering
-        - CGPA 3.8/4.00
-
-    - title: Bachelor of Science in Power Electronics and Control Engineering
-      institution: Menoufia University, Shebeen, Menoufia, Egypt
-      year: 2011 - 2016
-      description:
-        - Major Power Electronics and Control Engineering
-        - CGPA 3.81/4.00
+    - Hardware design engineer with 8+ years of experience delivering production-ready electronics for industrial, IoT, automotive, and medical products.
+    - Full product cycle - schematic capture, multi-layer and high-speed PCB layout in Altium Designer (FPGA, DDR3L), power electronics and battery management, motor control, embedded firmware (ARM, Nordic nRF, ESP32), board bring-up, and validation.
+    - Builds connected devices with LoRaWAN, LTE-M/NB-IoT, and satellite links, through in-house SMT assembly and 3D-printed enclosures.
+    - Published researcher in machine learning for SoC power and thermal modeling, hardware security, and edge AI.
 
 - title: Experience
   type: time_table
   contents:
-    - title: Research Assistant
-      institution: New Mexico State University (NMSU), Las Cruces, NM, USA
-      year: 2024 - Present
+    - title: Hardware Engineering Intern
+      institution: New Mexico State University (NMSU) - Precision Ranching Team, College of Agriculture
+      year: May 2026 - Present
+      location: Las Cruces, NM
       description:
-        - SoC Power and thermal Modeling
-        - Power and Thermal Management
-        - Hardware Performance optimization
-        - Virtual fence livestock collar hardware for the Precision Ranching team (LoRaWAN, cellular/satellite IoT)
+        - Design the electronics for a virtual fence livestock collar - schematic capture and multi-layer PCB layout in Altium Designer, battery charging and power management, Nordic nRF series MCU with a Semtech SX1262 LoRaWAN radio; board bring-up, bench testing, and debugging.
+        - PCB antenna integration with RF matching-network tuning and VNA measurements.
+        - Embedded firmware (nRF Connect SDK / Zephyr RTOS) with LoRaWAN and LTE-M/NB-IoT communication and satellite (NTN) connectivity; LoRaWAN gateways and ChirpStack network server.
+        - Established an in-house PCB assembly workflow - stencil printing, pick-and-place machine setup and operation, reflow soldering with custom SAC305 profiles, and SMD rework.
+        - Design and 3D-print collar enclosures (Bambu Lab H2C, Formlabs) in TPU and flexible resin.
+
+    - title: Graduate Research Assistant
+      institution: New Mexico State University (NMSU)
+      year: Jan 2024 - Present
+      location: Las Cruces, NM
+      description:
+        - Built physics-informed and hybrid analytical-ML models for SoC power and thermal estimation, published in IEEE and ACM venues.
+        - Researched thermal hardware Trojan attacks and defenses in multicore SoCs and 3D-stacked memory.
+        - Deployed machine learning models on edge and embedded devices, including real-time distracted-driving detection (p-YOLOv8).
 
     - title: Senior Hardware Design Engineer
-      institution: Tatweer Middle East & Africa - Government Sector, Abu Dhabi, UAE
-      year: 2022 - 2023
+      institution: Tatweer Middle East & Africa - Government Sector
+      year: Jan 2022 - Dec 2023
+      location: Abu Dhabi, UAE
       description:
-        - Designed complete PCB solutions including solar panel MPPT controllers
-        - Developed telematics devices for police cars with OBD diagnostics, tracking, and driver behavior monitoring
-        - Implemented power management systems for speed and seat belt radars
+        - Designed complete PCB solutions, including solar panel MPPT controllers and telematics devices for police cars (OBD diagnostics, tracking, driver behavior monitoring) and power management for speed and seat-belt radars.
+        - Managed the full hardware lifecycle - schematic capture, PCB layout, component selection, fabrication, bring-up, validation, design reviews, and documentation.
+        - Applied machine learning-based deployment strategies and performance optimization for radar systems.
+
+    - title: Teaching Assistant
+      institution: Menoufia University, Faculty of Electronic Engineering
+      year: Jan 2019 - Jan 2022
+      location: Menouf, Egypt
+      description:
+        - Taught Electronics, Power Electronics, Control Theory, and Operational Amplifiers.
+        - Led labs in PCB design (Altium Designer) and Embedded C programming; supported PLC, SCADA, and industrial automation labs.
+        - Course lectures and labs published on YouTube.
 
     - title: Hardware Design Engineer
-      institution: Egyptian Armed Forces Research Center, Cairo, Egypt
-      year: 2017 - 2019
+      institution: Egyptian Armed Forces Research Center
+      year: Jan 2017 - Dec 2019
+      location: Cairo, Egypt
       description:
-        - Managed Multi-Layer PCB Laboratory
-        - Oversaw fabrication and quality assurance of complex PCBs (up to 8 layers)
-        - Supported multiple research and engineering sectors
+        - Managed the Multi-Layer PCB Laboratory, overseeing fabrication and quality assurance of complex PCBs (up to 8 layers) for multiple research and engineering sectors.
 
     - title: Freelance Hardware Design Engineer
-      institution: Cairo, Egypt
-      year: 2014 - 2016
+      institution: Self-employed
+      year: Jan 2014 - Dec 2016
+      location: Cairo, Egypt
       description:
-        - Designed custom embedded hardware and multi-layer PCBs for industrial and IoT products
-        - Developed low-power IoT systems, data loggers, smart home controllers
-        - Created GSM/GPRS devices, power electronics, and control boards
-        - Handled complete design cycle schematic capture, PCB layout, component selection, fabrication, bring-up, and validation
+        - Designed custom embedded hardware and multi-layer PCBs for industrial and IoT applications - low-power IoT systems, data loggers, smart home controllers, GSM/GPRS devices, power electronics, and control boards.
+        - Managed the full hardware lifecycle - schematic capture, PCB layout, component selection, fabrication, bring-up, and validation.
+
+- title: Education
+  type: time_table
+  contents:
+    - title: Ph.D. in Electrical and Computer Engineering
+      institution: New Mexico State University (NMSU)
+      year: 2024 - 2027 (Expected)
+      location: Las Cruces, NM
+      description:
+        - GPA 4.00/4.00
+        - Research - machine learning for SoC power and thermal modeling, power management, and hardware security
+
+    - title: M.Sc. in Electrical and Computer Engineering
+      institution: New Mexico State University (NMSU)
+      year: 2024 - 2026
+      location: Las Cruces, NM
+      description:
+        - GPA 4.00/4.00
+
+    - title: M.Sc. in Industrial Electronics and Control Engineering
+      institution: Menoufia University
+      year: 2020 - 2022
+      location: Menoufia, Egypt
+      description:
+        - GPA 4.00/4.00
+
+    - title: Preparatory Year for M.Sc. in Industrial Electronics and Control Engineering
+      institution: Menoufia University
+      year: 2019 - 2020
+      location: Menoufia, Egypt
+      description:
+        - GPA 3.80/4.00
+
+    - title: B.Sc. in Industrial Electronics and Control Engineering
+      institution: Menoufia University
+      year: 2011 - 2016
+      location: Menoufia, Egypt
+      description:
+        - GPA 3.81/4.00
 
 - title: Technical Skills
   type: nested_list
   contents:
-    - title: Programming Languages
+    - title: PCB and Hardware Design
       items:
-        - C/C++, Embedded C
-        - Python, MATLAB
-        - Verilog HDL
-    - title: EDA Tools & IDEs
+        - Altium Designer, KiCad, Eagle
+        - Schematic capture, multi-layer PCB layout, power integrity, EMI-aware layout
+        - Protection circuitry, PMIC and battery management, board bring-up
+        - Design reviews and documentation
+    - title: High-Speed Interfaces
       items:
-        - Altium Designer (Advanced)
-        - KiCad, Eagle, LTSpice
-        - Proteus, Multisim
-        - Vivado, Micro C
-    - title: Microcontrollers & FPGA
+        - DDR3L, eMMC, QSPI
+        - USB 2.0 (FS/HS), Ethernet (RMII/MII/RGMII)
+        - Impedance-controlled and length-matched routing
+    - title: Embedded Systems
       items:
-        - Arduino Boards (All variants)
-        - ESP32 controllers (All variants)
-        - PIC and AVR MCUs
-        - Nordic nRF9151
-        - Xilinx Zybo Z7 and Zynq-7000
-        - Nvidia Jetson boards
-    - title: Communication Protocols
+        - C/C++, Embedded C, Python, MATLAB, Verilog HDL
+        - ARM MCUs, Nordic nRF series, ESP32, PIC, AVR, Arduino
+        - Xilinx Zynq-7000 and Zybo Z7, NVIDIA Jetson
+        - nRF Connect SDK (Zephyr RTOS), Vivado, STM32CubeIDE
+    - title: Protocols
       items:
         - UART, I2C, SPI, RS-232, RS-485
+        - CAN, OBD-II
         - Wi-Fi, GSM/GPRS, GPS
-        - LoRaWAN, LTE-M/NB-IoT
-        - USB 2.0 (FS/HS)
-        - Ethernet (10/100 via PHY, RMII/MII)
-        - OBD-II, CAN
-        - DDR3L, eMMC, QSPI
-    - title: IoT & Wireless
+    - title: IoT and Wireless
       items:
         - LoRaWAN (ChirpStack, Semtech SX1262)
-        - Cellular and satellite IoT (LTE-M/NB-IoT, NTN)
-        - PCB antenna integration
-    - title: Prototyping & Manufacturing
+        - LTE-M/NB-IoT, satellite NTN
+        - PCB antenna integration and RF matching-network tuning (VNA)
+    - title: Power and Motor Control
       items:
-        - SMT assembly and reflow profiling
-        - 3D-printed enclosures (resin, TPU)
-    - title: Design Expertise
+        - MPPT solar charge controllers, DC-AC inverters (SPWM)
+        - Battery charging and management
+        - MOSFET motor drivers, DC and stepper motor control (PID, fuzzy logic)
+    - title: Test and Measurement
       items:
-        - Multi-layer PCB Design (up to 8 layers)
-        - High-Speed Digital Design
-        - Power Integrity Analysis
-        - EMI-Aware Layout
-        - Protection Circuitry Design
-        - PMIC and Battery Management Systems
-        - Motor Control (PID, Fuzzy Logic, AI)
+        - Oscilloscopes, logic analyzers, spectrum analyzer, VNA, LCR meter
+        - Electronic loads, programmable power supplies, current probes, in-circuit debuggers
+        - High-speed probing and signal-integrity measurements, Python test automation
+    - title: Prototyping and Manufacturing
+      items:
+        - SMT assembly and rework (stencil printing, pick-and-place, reflow profiling)
+        - 3D printing (TPU, flexible resin)
+    - title: AI/ML
+      items:
+        - PyTorch, TensorFlow, Keras, Scikit-learn, NumPy, Pandas
+        - YOLO, NVIDIA cuML
+        - Physics-informed machine learning, edge AI deployment
+    - title: Simulation and Tools
+      items:
+        - LTspice, Proteus, Multisim, Simulink, LabVIEW
+        - Git, Docker, Linux
 
-- title: Academic Honors
+- title: Honors and Certifications
   type: time_table
   contents:
     - year: 2023
       items:
-        - Runner Up, NMSU Data Mining Contest (97% accuracy in customer query intent classification)
+        - Runner-up, NMSU Data Mining Contest (97% accuracy in customer query intent classification)
     - year: 2011-2016
       items:
-        - Dean's List of Honor (CGPA 3.75+)
-        - Government Scholarship in Junior Scholarship Examination
-
-- title: Certifications
-  type: list
-  contents:
-    - Deep Learning Specialization (Coursera)
-    - TensorFlow Developer Specialization (Coursera)
-    - High-Level Synthesis for FPGA (Udemy)
+        - Dean's List of Honor, Menoufia University
+    - year: Certifications
+      items:
+        - Deep Learning Specialization (Coursera)
+        - TensorFlow Developer Specialization (Coursera)
+        - High-Level Synthesis for FPGA (Udemy)
 
 - title: Relevant Coursework
   type: list
   contents:
-    - Hardware & Software Co-design, Computer Architecture, Analog VLSI Design
+    - Hardware and Software Co-design, Computer Architecture, Analog VLSI Design
     - Hardware Security and Trust, Random Signal Analysis, Data Mining
-    - Power Electronics, Digital Logic Design, Microprocessor and Interfacing
+    - Power Electronics, Digital Logic Design, Microprocessors and Interfacing
     - VLSI I, Digital Signal Processing, ASIC Design
     - Artificial Intelligence I, ARM SoC Design
