@@ -32,7 +32,7 @@
       year: May 2026 - Present
       location: Las Cruces, NM
       description:
-        - Design the electronics for a virtual fence livestock collar - schematic capture and multi-layer PCB layout in Altium Designer, battery charging and power management, Nordic nRF series MCU with a Semtech SX1262 LoRaWAN radio; board bring-up, bench testing, and debugging.
+        - Develop the hardware and firmware for a virtual fence livestock collar - schematic capture and multi-layer PCB layout in Altium Designer, battery charging and power management, Nordic nRF series MCU with a LoRaWAN radio; board bring-up, bench testing, and debugging.
         - PCB antenna integration with RF matching-network tuning and VNA measurements.
         - Embedded firmware (nRF Connect SDK / Zephyr RTOS) with LoRaWAN and LTE-M/NB-IoT communication and satellite (NTN) connectivity; LoRaWAN gateways and ChirpStack network server.
         - Established an in-house PCB assembly workflow - stencil printing, pick-and-place machine setup and operation, reflow soldering with custom SAC305 profiles, and SMD rework.
@@ -146,7 +146,7 @@
         - Wi-Fi, GSM/GPRS, GPS
     - title: IoT and Wireless
       items:
-        - LoRaWAN (ChirpStack, Semtech SX1262)
+        - LoRaWAN (ChirpStack)
         - LTE-M/NB-IoT, satellite NTN
         - PCB antenna integration and RF matching-network tuning (VNA)
     - title: Power and Motor Control
