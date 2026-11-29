@@ -44,6 +44,7 @@ Designed and built a **dual-axis solar panel sun tracking system** that continuo
 ## How It Works
 
 Four light sensors (LDRs) are placed in a cross pattern on the solar panel. The MCU compares the light intensity across each pair:
+
 - If the east sensor reads more light than the west → rotate panel east (azimuth correction)
 - If the north sensor reads more than the south → tilt panel accordingly (elevation correction)
 
@@ -53,15 +54,15 @@ The MCU drives the MOSFET H-bridges to run the motors until the sensors are bala
 
 ## Hardware Architecture
 
-| Block | Implementation |
-|---|---|
-| MCU | ATmega2560 — tracking algorithm, motor control, display |
-| Sensors | LDR / photodiode array — sun position detection |
-| Motor Driver | MOSFET H-bridge array with heatsinks — dual-axis motor drive |
-| Power | Nichicon 2200µF/50V capacitors — motor inrush filtering; backup power rail |
-| Display | OLED — tracking status and system info |
-| User Interface | Push buttons + rotary encoder — manual control and settings |
-| Outputs | Screw terminal blocks — motor connections and sensor wiring |
+| Block          | Implementation                                                             |
+| -------------- | -------------------------------------------------------------------------- |
+| MCU            | ATmega2560 — tracking algorithm, motor control, display                    |
+| Sensors        | LDR / photodiode array — sun position detection                            |
+| Motor Driver   | MOSFET H-bridge array with heatsinks — dual-axis motor drive               |
+| Power          | Nichicon 2200µF/50V capacitors — motor inrush filtering; backup power rail |
+| Display        | OLED — tracking status and system info                                     |
+| User Interface | Push buttons + rotary encoder — manual control and settings                |
+| Outputs        | Screw terminal blocks — motor connections and sensor wiring                |
 
 ---
 
@@ -80,4 +81,4 @@ The MCU drives the MOSFET H-bridges to run the motors until the sensors are bala
 ✅ Implemented real-time light-sensor-based tracking algorithm  
 ✅ Designed high-current MOSFET motor driver stage with thermal management  
 ✅ Integrated OLED display, manual controls, and backup power on a single board  
-✅ Maximizes solar panel power output by maintaining optimal sun-facing angle  
+✅ Maximizes solar panel power output by maintaining optimal sun-facing angle

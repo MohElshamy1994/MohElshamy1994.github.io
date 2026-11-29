@@ -40,13 +40,13 @@ Designed a **smart Wi-Fi touch switch** that replaces any standard wall switch, 
 
 ## Hardware Architecture
 
-| Block | Implementation |
-|---|---|
+| Block       | Implementation                                                                   |
+| ----------- | -------------------------------------------------------------------------------- |
 | Touch Panel | Aluminum wall plate with capacitive/resistive touch zones + green LED indicators |
-| Wi-Fi | ESP8266 (ESP-01) — remote control via smartphone from anywhere |
-| MCU | DIP microcontroller — touch detection, relay logic, Wi-Fi command handling |
-| Relay Board | 8× relays + screw terminals — AC load switching per channel |
-| Power | SMPS — regulated DC supply for logic and relay coils |
+| Wi-Fi       | ESP8266 (ESP-01) — remote control via smartphone from anywhere                   |
+| MCU         | DIP microcontroller — touch detection, relay logic, Wi-Fi command handling       |
+| Relay Board | 8× relays + screw terminals — AC load switching per channel                      |
+| Power       | SMPS — regulated DC supply for logic and relay coils                             |
 
 ---
 
@@ -65,4 +65,4 @@ Designed a **smart Wi-Fi touch switch** that replaces any standard wall switch, 
 ✅ Touch-sensitive panel with green LED status indicators for intuitive use  
 ✅ Wi-Fi remote control from anywhere in the world via smartphone  
 ✅ 8-channel relay board for multi-circuit load switching  
-✅ Seamlessly combines local touch control and remote IoT operation  
+✅ Seamlessly combines local touch control and remote IoT operation

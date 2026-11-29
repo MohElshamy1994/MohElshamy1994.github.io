@@ -25,15 +25,15 @@ I did the full design myself: 13 schematic sheets, footprint library, stack-up, 
 
 ## At a Glance
 
-| | |
-|---|---|
-| **SoC** | Xilinx Zynq-7000 XC7Z010 (dual Cortex-A9 + FPGA fabric), 400-ball BGA, 0.8 mm pitch |
-| **Memory** | 1 GB DDR3L (2 x Micron MT41K256M16), 4 GB eMMC, 128 Mb QSPI flash |
+|                |                                                                                                 |
+| -------------- | ----------------------------------------------------------------------------------------------- |
+| **SoC**        | Xilinx Zynq-7000 XC7Z010 (dual Cortex-A9 + FPGA fabric), 400-ball BGA, 0.8 mm pitch             |
+| **Memory**     | 1 GB DDR3L (2 x Micron MT41K256M16), 4 GB eMMC, 128 Mb QSPI flash                               |
 | **Interfaces** | Gigabit Ethernet (RTL8211F, RGMII), USB 2.0 High-Speed (USB3320, ULPI), USB-JTAG/UART (FT2232H) |
-| **Power** | 5 V input, four synchronous buck rails (1.0 V, 1.35 V, 1.8 V, 3.3 V), DDR termination regulator |
-| **Stack-up** | 10 layers: 5 signal, 4 ground, 1 power; every signal layer has an adjacent ground plane |
-| **Size** | 90 x 60 mm, 425 components on both sides, 324 nets |
-| **Tools** | Altium Designer |
+| **Power**      | 5 V input, four synchronous buck rails (1.0 V, 1.35 V, 1.8 V, 3.3 V), DDR termination regulator |
+| **Stack-up**   | 10 layers: 5 signal, 4 ground, 1 power; every signal layer has an adjacent ground plane         |
+| **Size**       | 90 x 60 mm, 425 components on both sides, 324 nets                                              |
+| **Tools**      | Altium Designer                                                                                 |
 
 ## High-Speed Design
 

@@ -55,13 +55,13 @@ Designed and built the **Tatweer T-CAN**, a compact dual-channel CAN bus debugge
 
 ## Hardware Architecture
 
-| Component | Role |
-|---|---|
-| ESP32-WROVER-E | Main processor + Wi-Fi for wireless data streaming |
-| MCP2515 | CAN controller (SPI interface), handles CAN0 & CAN1 |
-| SPI Bus | Connects ESP32 to MCP2515 |
-| Multi-wire connector | Interfaces with vehicle CAN H/L lines and power |
-| USB-C port | Power input and firmware flashing |
+| Component            | Role                                                |
+| -------------------- | --------------------------------------------------- |
+| ESP32-WROVER-E       | Main processor + Wi-Fi for wireless data streaming  |
+| MCP2515              | CAN controller (SPI interface), handles CAN0 & CAN1 |
+| SPI Bus              | Connects ESP32 to MCP2515                           |
+| Multi-wire connector | Interfaces with vehicle CAN H/L lines and power     |
+| USB-C port           | Power input and firmware flashing                   |
 
 ---
 
@@ -80,4 +80,4 @@ Designed and built the **Tatweer T-CAN**, a compact dual-channel CAN bus debugge
 ✅ Dual-channel CAN bus capture and decode in real time  
 ✅ Wireless data streaming via ESP32 Wi-Fi  
 ✅ Ultra-compact form factor fitting inside vehicle dashboards  
-✅ Successfully deployed and validated in real vehicles  
+✅ Successfully deployed and validated in real vehicles

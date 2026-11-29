@@ -28,12 +28,12 @@ Designed and programmed a **hospital medical gas pipeline alarm system** that co
 
 ## Monitored Gas Lines
 
-| Gas Line | Pressure | Status Display |
-|---|---|---|
+| Gas Line    | Pressure                | Status Display |
+| ----------- | ----------------------- | -------------- |
 | Oxygen (O₂) | Medical supply pressure | Normal / Fault |
-| Vacuum | Suction line pressure | Normal / Fault |
-| Air (Low) | 4-bar medical air | Normal / Fault |
-| Air (High) | 7-bar medical air | Normal / Fault |
+| Vacuum      | Suction line pressure   | Normal / Fault |
+| Air (Low)   | 4-bar medical air       | Normal / Fault |
+| Air (High)  | 7-bar medical air       | Normal / Fault |
 
 ---
 
@@ -52,14 +52,14 @@ Designed and programmed a **hospital medical gas pipeline alarm system** that co
 
 ## Hardware Architecture
 
-| Block | Implementation |
-|---|---|
-| MCU | PIC microcontroller — C language firmware, 4-channel monitoring loop |
-| Display | 20×4 LCD — real-time gas line status per channel |
-| Visual Alarm | LED indicator array — green (normal) / alarm state on fault |
-| Audio Alarm | Speaker + audio amplifier board — audible alert on fault |
-| Inputs | Screw terminal blocks — pressure sensor signal inputs per gas line |
-| Feedback | Fault-cleared confirmation — LCD and LED update when line recovers |
+| Block        | Implementation                                                       |
+| ------------ | -------------------------------------------------------------------- |
+| MCU          | PIC microcontroller — C language firmware, 4-channel monitoring loop |
+| Display      | 20×4 LCD — real-time gas line status per channel                     |
+| Visual Alarm | LED indicator array — green (normal) / alarm state on fault          |
+| Audio Alarm  | Speaker + audio amplifier board — audible alert on fault             |
+| Inputs       | Screw terminal blocks — pressure sensor signal inputs per gas line   |
+| Feedback     | Fault-cleared confirmation — LCD and LED update when line recovers   |
 
 ---
 
@@ -80,4 +80,4 @@ Designed and programmed a **hospital medical gas pipeline alarm system** that co
 ✅ Fault-cleared feedback confirms safe line recovery  
 ✅ Real-time LCD status display for all gas lines  
 ✅ Programmed entirely in C on a PIC microcontroller — no library dependencies  
-✅ Designed for reliable continuous operation in a hospital environment  
+✅ Designed for reliable continuous operation in a hospital environment

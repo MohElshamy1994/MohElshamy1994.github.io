@@ -40,14 +40,14 @@ Designed a **custom electronic control circuit** for a motorized medical chair, 
 
 ## Hardware Architecture
 
-| Block | Implementation |
-|---|---|
-| Display | 20×4 character LCD (204ZPA) with blue backlight |
-| MCU | Microcontroller managing button input, display, and output logic |
-| Motor Drive | DIP motor driver IC — bi-directional actuator control |
-| Power | DC-DC buck converter — regulated rail for all subsystems |
-| User Input | 4 push buttons for position commands |
-| Outputs | 16-channel screw terminal bank for actuator wiring |
+| Block       | Implementation                                                   |
+| ----------- | ---------------------------------------------------------------- |
+| Display     | 20×4 character LCD (204ZPA) with blue backlight                  |
+| MCU         | Microcontroller managing button input, display, and output logic |
+| Motor Drive | DIP motor driver IC — bi-directional actuator control            |
+| Power       | DC-DC buck converter — regulated rail for all subsystems         |
+| User Input  | 4 push buttons for position commands                             |
+| Outputs     | 16-channel screw terminal bank for actuator wiring               |
 
 ---
 
@@ -65,4 +65,4 @@ Designed a **custom electronic control circuit** for a motorized medical chair, 
 ✅ Designed a complete motor control solution for a medical chair  
 ✅ Integrated 20×4 LCD for real-time position and status feedback  
 ✅ 16-channel output bank supporting multiple independent actuators  
-✅ Compact single-board design combining control, display, and power  
+✅ Compact single-board design combining control, display, and power

@@ -65,14 +65,14 @@ Stepper Motors (X / Y / Z axes)
 
 ## Hardware Architecture
 
-| Block | Implementation |
-|---|---|
-| PC Interface | Parallel port (LPT) DB25 — step/direction signals from CNC software |
-| Controller | 3× Microchip PIC DIP40 MCUs — one per axis, stepping sequence generation |
-| Driver ICs | ULN2003 / transistor arrays — stepper coil current switching |
-| Stepper Motors | Multi-axis motion — X, Y, Z CNC axes |
-| PCBs | Hand-etched custom copper boards |
-| Power | Dedicated SMPS — motor and logic power rails |
+| Block          | Implementation                                                           |
+| -------------- | ------------------------------------------------------------------------ |
+| PC Interface   | Parallel port (LPT) DB25 — step/direction signals from CNC software      |
+| Controller     | 3× Microchip PIC DIP40 MCUs — one per axis, stepping sequence generation |
+| Driver ICs     | ULN2003 / transistor arrays — stepper coil current switching             |
+| Stepper Motors | Multi-axis motion — X, Y, Z CNC axes                                     |
+| PCBs           | Hand-etched custom copper boards                                         |
+| Power          | Dedicated SMPS — motor and logic power rails                             |
 
 ---
 
@@ -92,4 +92,4 @@ Stepper Motors (X / Y / Z axes)
 ✅ Implemented parallel port interface for G-code compatibility with standard PC CNC software  
 ✅ Designed and hand-etched all custom PCBs — controller, driver, and interface boards  
 ✅ Independent PIC per axis for reliable multi-axis stepper control  
-✅ Full system validated with stepper motor motion under PC command  
+✅ Full system validated with stepper motor motion under PC command

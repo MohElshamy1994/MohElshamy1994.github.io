@@ -55,6 +55,7 @@ Designed and developed an **official electronic impound and monitoring unit** fo
 ## Key Features & Functionality
 
 ### Vehicle Tracking & Monitoring
+
 - **Multi-Constellation GNSS**: GPS, GLONASS, Galileo, and BeiDou support with Assisted GNSS (A-GNSS) for faster acquisition
 - **Intelligent State Machine**: Deep Sleep → Wake Confirm → Stationary Monitor → Moving Track → Alarm/Report
 - **Motion Detection**: IMU-based accelerometer with low-power wake interrupts for efficient motion detection
@@ -62,6 +63,7 @@ Designed and developed an **official electronic impound and monitoring unit** fo
 - **Geofencing**: Configurable geofence boundaries with allowed movement windows
 
 ### Tamper Detection & Security
+
 - **Enclosure Tamper Detection**: Enclosure open switch monitoring
 - **Power Cut Detection**: Detects main power disconnection attempts
 - **Antenna Disconnect Detection**: Monitors antenna connection integrity
@@ -69,6 +71,7 @@ Designed and developed an **official electronic impound and monitoring unit** fo
 - **Secure Authentication**: Mutual authentication between device and server using certificates/keys stored in secure element
 
 ### Ultra-Low Power Operation
+
 - **12+ Month Battery Life**: Optimized for extended autonomous operation
 - **Deep Sleep Mode**: Ultra-low quiescent current sleep rail (<50µA typical)
 - **IMU Wake Interrupts**: Motion-triggered wake-up eliminates need for continuous GNSS polling
@@ -76,6 +79,7 @@ Designed and developed an **official electronic impound and monitoring unit** fo
 - **Store-and-Forward**: Local data buffering for network dead zones
 
 ### Communication & Security
+
 - **Cellular Connectivity**: LTE Cat-1/4 or LTE-M/NB-IoT depending on coverage and latency requirements
 - **Encrypted Transport**: TLS encryption for all communications
 - **Signed Commands**: Cryptographic signature verification for all server commands
@@ -87,12 +91,14 @@ Designed and developed an **official electronic impound and monitoring unit** fo
 ### Hardware Architecture
 
 **PCB Design:**
+
 - **Multi-layer Design**: Optimized PCB layout using Altium Designer
 - **Power Distribution**: Dedicated low-quiescent power rails for sleep mode
 - **Thermal Management**: Component selection and layout for extreme Abu Dhabi temperatures
 - **Signal Integrity**: Careful routing for GNSS and cellular coexistence
 
 **Core Components:**
+
 - **Cellular Module**: LTE Cat-1/4 or LTE-M/NB-IoT module for reliable connectivity
 - **GNSS Receiver**: Multi-constellation GNSS with A-GNSS support for fast acquisition
 - **IMU Sensor**: Low-power accelerometer with wake interrupt capability
@@ -101,6 +107,7 @@ Designed and developed an **official electronic impound and monitoring unit** fo
 - **Backup Battery**: Optional but critical for tamper detection and extended operation
 
 **Automotive Power Front-End:**
+
 - **Wide Input Range**: 9-36V DC automotive input
 - **Reverse Polarity Protection**: Schottky diode and MOSFET-based protection
 - **Load Dump Protection**: TVS diodes and clamping circuits for automotive transients
@@ -109,6 +116,7 @@ Designed and developed an **official electronic impound and monitoring unit** fo
 - **Backup Battery System**: Enables operation and tamper detection when main power is disconnected
 
 **Tamper Sensors:**
+
 - **Enclosure Open Switch**: Magnetic or mechanical switch for enclosure monitoring
 - **Power Cut Detection**: Voltage monitoring for main power disconnection
 - **Antenna Disconnect Detection**: RF monitoring for antenna integrity
@@ -117,6 +125,7 @@ Designed and developed an **official electronic impound and monitoring unit** fo
 ### Firmware & Logic Implementation
 
 **State Machine Architecture:**
+
 - **Deep Sleep State**: Ultra-low power mode with IMU wake interrupts enabled
 - **Wake Confirm State**: Initial wake-up and system health check
 - **Stationary Monitor State**: Low-power monitoring with periodic position checks
@@ -124,12 +133,14 @@ Designed and developed an **official electronic impound and monitoring unit** fo
 - **Alarm/Report State**: Event reporting and server communication
 
 **Intelligent Debouncing Strategy:**
+
 - **Motion Persistence Confirmation**: Motion must persist for N seconds before state transition
 - **Displacement Threshold**: Confirms actual movement exceeds minimum threshold
 - **Rate-Limited Alarms**: Prevents alarm spam while maintaining critical event reporting
 - **Breadcrumb Logging**: Continuous position logging with intelligent sampling rates
 
 **Power Management:**
+
 - **Adaptive Sampling Rates**: Dynamic adjustment based on vehicle state
 - **GNSS Duty Cycling**: Periodic position fixes instead of continuous tracking
 - **Cellular Power Gating**: Radio powered only during communication windows
@@ -138,6 +149,7 @@ Designed and developed an **official electronic impound and monitoring unit** fo
 ### Communications & Backend Integration
 
 **Security Architecture:**
+
 - **Mutual Authentication**: Device and server authenticate each other using certificates
 - **TLS Encryption**: All data transport encrypted using TLS 1.2+
 - **Signed Commands**: Server commands cryptographically signed and verified
@@ -145,12 +157,14 @@ Designed and developed an **official electronic impound and monitoring unit** fo
 - **Audit Logging**: Comprehensive logs of all commands, events, and state changes
 
 **Backend Rules & Policies:**
+
 - **Geofence Management**: Configurable boundaries with allowed movement windows
 - **Event Classification**: Motion, tow, ignition, jammer suspected, enclosure opened, power cut
 - **Privacy Compliance**: Data retention policies and privacy controls
 - **Command Audit**: Strict logging of who sent what command and when
 
 **Network Resilience:**
+
 - **Store-and-Forward**: Local buffering for network dead zones
 - **Retry Mechanisms**: Automatic retry with exponential backoff
 - **Connection Management**: Efficient connection establishment and teardown
@@ -187,6 +201,7 @@ Achieving 12+ months of battery life while maintaining reliable tracking, tamper
    - Efficient data structures and algorithms
 
 **Results Achieved:**
+
 - Successfully achieved 12+ months of battery life
 - Maintained reliable tracking and tamper detection
 - Zero power-related failures in field deployment
@@ -195,18 +210,21 @@ Achieving 12+ months of battery life while maintaining reliable tracking, tamper
 ### Practical Challenges: Abu Dhabi Conditions
 
 **Heat Management:**
+
 - **Enclosure Design**: Ventilation and thermal management for extreme temperatures
 - **Battery Safety**: Temperature monitoring and protection for backup battery
 - **Component Derating**: All components selected with appropriate temperature derating
 - **Thermal Simulation**: Validated design for 50°C+ ambient conditions
 
 **GNSS Performance:**
+
 - **Urban Multipath**: Advanced filtering algorithms for urban canyon environments
 - **Confirmation Logic**: Multiple position fixes required before state changes
 - **A-GNSS Integration**: Assisted GNSS for faster acquisition in challenging conditions
 - **Signal Quality Monitoring**: Continuous assessment of GNSS signal quality
 
 **Network Coverage:**
+
 - **Dead Zone Handling**: Store-and-forward capability for network outages
 - **Multi-band Support**: Flexible cellular module selection based on coverage
 - **Connection Resilience**: Robust connection management and retry logic
@@ -215,17 +233,20 @@ Achieving 12+ months of battery life while maintaining reliable tracking, tamper
 ### Safety & Policy Compliance
 
 **Immobilization Safety:**
+
 - **Stationary-Only Disable**: Immobilization only when vehicle is confirmed stationary
 - **Safety Interlocks**: Multiple confirmation steps before immobilization
 - **Emergency Override**: Manual override capabilities for authorized personnel
 
 **Audit & Compliance:**
+
 - **Comprehensive Audit Logs**: All commands, events, and state changes logged
 - **Command Attribution**: Who sent what command and when
 - **Data Retention**: Configurable retention policies
 - **Privacy Controls**: Compliance with data protection regulations
 
 **Deployment Safety:**
+
 - **Authorized Personnel Only**: Secure authentication for all operations
 - **Command Verification**: Multi-factor verification for critical commands
 - **Rollback Capability**: Ability to reverse commands if needed
@@ -252,6 +273,7 @@ Achieving 12+ months of battery life while maintaining reliable tracking, tamper
 ## Technologies & Tools
 
 **Hardware Design:**
+
 - Altium Designer (PCB design and layout)
 - PDN analyzer in Altium Designer
 - Thermal simulation tools
@@ -259,6 +281,7 @@ Achieving 12+ months of battery life while maintaining reliable tracking, tamper
 - Power consumption analysis tools
 
 **Hardware Components:**
+
 - Ultra-low-power microcontroller
 - LTE Cat-1/4 or LTE-M/NB-IoT cellular modules
 - Multi-constellation GNSS receivers with A-GNSS
@@ -268,6 +291,7 @@ Achieving 12+ months of battery life while maintaining reliable tracking, tamper
 - Backup battery systems
 
 **Software:**
+
 - Embedded C programming
 - Real-time operating system (RTOS)
 - State machine implementation
@@ -276,6 +300,7 @@ Achieving 12+ months of battery life while maintaining reliable tracking, tamper
 - Power management firmware
 
 **Testing Equipment:**
+
 - Power analyzers for current consumption measurement
 - GNSS simulators for testing
 - Environmental chambers for thermal testing

@@ -43,21 +43,25 @@ Designed a complete **industrial data logger kit** providing a unified solution 
 ## Key Features
 
 ### Communication Protocols
+
 - **RS485** — industrial serial communication via screw terminal interface
 - **RS232** — standard serial via DB9 connector
 - **GPRS** — cellular data transmission for remote monitoring
 - **Wi-Fi** — wireless local connectivity via ESP8266 module
 
 ### I/O Capabilities
+
 - **16 Digital Inputs** — screw terminal bank for discrete signal acquisition
 - **16 Analog Inputs** — screw terminal bank for sensor and signal monitoring
 - **MicroSD Card** — onboard data logging and local storage
 
 ### Power System
+
 - **Backup Battery** — ensures continuous operation during power outages
 - **Smart Battery Charger** — intelligent charging with battery level indication LEDs
 
 ### Protection
+
 - **Short Circuit Protection** — safeguards all output and input channels
 - **Reverse Polarity Protection** — prevents damage from incorrect wiring
 - **ESD Protection** — on all external-facing interfaces
@@ -66,16 +70,16 @@ Designed a complete **industrial data logger kit** providing a unified solution 
 
 ## Hardware Architecture
 
-| Block | Implementation |
-|---|---|
-| Main MCU | QFP microcontroller — I/O control, protocol handling, logging |
-| Wi-Fi | ESP8266 module — wireless data transmission |
-| Cellular | GPRS module — remote data upload |
-| Serial | RS232 via DB9, RS485 via screw terminals |
-| Storage | MicroSD card adapter for local data logging |
-| Digital I/O | 16-channel screw terminal bank |
-| Analog I/O | 16-channel screw terminal bank |
-| Power backup | Battery + smart charger with level indicators |
+| Block        | Implementation                                                |
+| ------------ | ------------------------------------------------------------- |
+| Main MCU     | QFP microcontroller — I/O control, protocol handling, logging |
+| Wi-Fi        | ESP8266 module — wireless data transmission                   |
+| Cellular     | GPRS module — remote data upload                              |
+| Serial       | RS232 via DB9, RS485 via screw terminals                      |
+| Storage      | MicroSD card adapter for local data logging                   |
+| Digital I/O  | 16-channel screw terminal bank                                |
+| Analog I/O   | 16-channel screw terminal bank                                |
+| Power backup | Battery + smart charger with level indicators                 |
 
 ---
 
@@ -95,4 +99,4 @@ Designed a complete **industrial data logger kit** providing a unified solution 
 ✅ Onboard MicroSD logging for offline and standalone operation  
 ✅ Smart battery charger with level indication for reliable backup power  
 ✅ Full protection suite — ESD, reverse polarity, and short circuit  
-✅ Designed entirely in Altium Designer  
+✅ Designed entirely in Altium Designer

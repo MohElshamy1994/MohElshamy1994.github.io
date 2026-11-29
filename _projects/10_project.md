@@ -63,14 +63,14 @@ This prevents file system corruption, ECU misbehavior, and data loss on power-of
 
 ## Hardware Architecture
 
-| Stage | Implementation |
-|---|---|
-| Input | 12V automotive battery, fuse + TVS + reverse polarity protection |
-| Switching | Automotive relays (12V coil), MCU-controlled per domain |
-| Fused outputs | Individual blade fuse channels, dedicated output terminals |
-| DC-DC | Buck converter — 5V & 3.3V rails for logic |
-| MCU | QFP microcontroller — sequencing, fault detection, watchdog |
-| Interface | Terminal blocks, diagnostic/programming header |
+| Stage         | Implementation                                                   |
+| ------------- | ---------------------------------------------------------------- |
+| Input         | 12V automotive battery, fuse + TVS + reverse polarity protection |
+| Switching     | Automotive relays (12V coil), MCU-controlled per domain          |
+| Fused outputs | Individual blade fuse channels, dedicated output terminals       |
+| DC-DC         | Buck converter — 5V & 3.3V rails for logic                       |
+| MCU           | QFP microcontroller — sequencing, fault detection, watchdog      |
+| Interface     | Terminal blocks, diagnostic/programming header                   |
 
 ---
 
@@ -89,4 +89,4 @@ This prevents file system corruption, ECU misbehavior, and data loss on power-of
 ✅ Implemented intelligent multi-channel power sequencing with relay control  
 ✅ Designed comprehensive automotive protection (TVS, fuses, reverse polarity)  
 ✅ Integrated MCU-based fault detection and watchdog supervision  
-✅ Enabled safe, stable boot and shutdown of all vehicle subsystems  
+✅ Enabled safe, stable boot and shutdown of all vehicle subsystems

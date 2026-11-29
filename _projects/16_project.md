@@ -55,16 +55,16 @@ Designed and built an **elevator floor announcement and display system** that au
 
 ## Hardware Architecture
 
-| Block | Implementation |
-|---|---|
-| MCU | DIP microcontroller — floor detection logic, audio playback control, display drive |
+| Block        | Implementation                                                                      |
+| ------------ | ----------------------------------------------------------------------------------- |
+| MCU          | DIP microcontroller — floor detection logic, audio playback control, display drive  |
 | Floor Inputs | Optocoupler-isolated input array — one per floor, reads elevator controller signals |
-| Audio | MicroSD card reader — stores floor announcement audio files |
-| Amplifier | Audio power amplifier with heatsink — drives speaker output |
-| Speaker | Round speaker driver — cabin audio announcement output |
-| Display | 2-digit 7-segment display — real-time floor number |
-| Emergency | EMERG I/P terminal — emergency voice trigger |
-| Interface | Screw terminal banks — OUT FROM ELEVATOR, OUT TO ANOTHER SEG, SPEAKER |
+| Audio        | MicroSD card reader — stores floor announcement audio files                         |
+| Amplifier    | Audio power amplifier with heatsink — drives speaker output                         |
+| Speaker      | Round speaker driver — cabin audio announcement output                              |
+| Display      | 2-digit 7-segment display — real-time floor number                                  |
+| Emergency    | EMERG I/P terminal — emergency voice trigger                                        |
+| Interface    | Screw terminal banks — OUT FROM ELEVATOR, OUT TO ANOTHER SEG, SPEAKER               |
 
 ---
 
@@ -85,4 +85,4 @@ Designed and built an **elevator floor announcement and display system** that au
 ✅ MicroSD-based audio for easy floor announcement customization  
 ✅ Integrated floor display, audio amplifier, and elevator interface on a single board  
 ✅ Successfully tested live with a real elevator controller and speaker output  
-✅ Supports multi-floor buildings with optocoupler-isolated per-floor inputs  
+✅ Supports multi-floor buildings with optocoupler-isolated per-floor inputs
