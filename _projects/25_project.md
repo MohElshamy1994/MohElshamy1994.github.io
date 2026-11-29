@@ -10,7 +10,9 @@ related_publications: false
 
 ## Project Overview
 
-As part of NMSU's **Precision Ranching** team, I am developing the hardware and the firmware for a **virtual fence livestock collar**. The collar tracks each animal's position and gives a cue when it approaches a boundary drawn on a map, so ranchers can manage grazing without building or moving physical fences.
+As part of NMSU's **Precision Ranching** team, I am developing the hardware and the firmware for a **directional virtual fence livestock collar**. The collar tracks each animal's position and gives a cue when it approaches a boundary drawn on a map, so ranchers can manage grazing without building or moving physical fences.
+
+What makes the collar **directional** is that it does not just detect "too close to the fence": with a sounder beside each ear, the firmware computes the angle between the animal's compass heading and the direction of the boundary, plays the cue in the ear facing the fence, and stops it the moment the animal turns away — so the animal learns which way to go, not just that it crossed a line. I developed this angle computation, and everything else in the collar — both pods' hardware and all of the firmware — myself. In field testing the collar performs with **99% accuracy**.
 
 The main engineering challenge is connectivity: Southwestern rangelands often have no cellular coverage, so the collar combines a long-range LoRaWAN link with a cellular/satellite fallback.
 
@@ -298,5 +300,5 @@ Later revisions move from the pre-certified module to a design that can also rea
 I develop the collar's hardware and firmware:
 
 - **Hardware:** system architecture, schematic capture and PCB layout for both pods, the high-voltage stimulus design, radio and antenna integration, power design, and the path toward a manufacturable, certifiable product.
-- **Firmware:** the embedded firmware on the collar's microcontroller with Zephyr RTOS: sensor and GNSS drivers, low-power sleep and wake scheduling, the stimulus control, and the LoRaWAN and cellular/satellite links, plus the LoRaWAN gateways and network server.
+- **Firmware:** the embedded firmware on the collar's microcontroller with Zephyr RTOS: the directional cue engine (compass heading and fence-angle computation), sensor and GNSS drivers, low-power sleep and wake scheduling, the stimulus control, and the LoRaWAN and cellular/satellite links, plus the LoRaWAN gateways and network server.
 - **Test:** board bring-up, bench testing and field trials for every revision.
