@@ -44,12 +44,12 @@ Each floor button is replaced by a capacitive sensor. When a hand is brought clo
 
 ## Hardware Architecture
 
-| Block | Implementation |
-|---|---|
-| Sensing | Capacitive proximity sensors — one per floor channel |
-| Sensitivity | Blue trim potentiometers for per-channel threshold tuning |
-| MCU | Arduino-compatible QFP microcontroller |
-| Output | Transistor array driving elevator relay inputs |
+| Block       | Implementation                                              |
+| ----------- | ----------------------------------------------------------- |
+| Sensing     | Capacitive proximity sensors — one per floor channel        |
+| Sensitivity | Blue trim potentiometers for per-channel threshold tuning   |
+| MCU         | Arduino-compatible QFP microcontroller                      |
+| Output      | Transistor array driving elevator relay inputs              |
 | Connections | Green screw terminal blocks for elevator wiring integration |
 
 ---
@@ -69,4 +69,4 @@ Each floor button is replaced by a capacitive sensor. When a hand is brought clo
 ✅ Multi-channel design supporting multiple floors on a single board  
 ✅ Per-channel sensitivity adjustment for reliable real-world performance  
 ✅ Drop-in integration with standard elevator control wiring  
-✅ Designed in Altium Designer and programmed with Arduino IDE  
+✅ Designed in Altium Designer and programmed with Arduino IDE

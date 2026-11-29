@@ -28,22 +28,26 @@ Designed and developed an **industrial-grade IoT controller kit** intended as a 
 ## Key Features & Functionality
 
 ### Signal Interfacing
+
 - **Analog Input Handling**: Dedicated analog input terminal blocks for sensor and signal acquisition
 - **Digital I/O**: Multiple digital input/output ports for actuator control and digital sensing
 - **Screw Terminal Connectors**: Industrial-grade terminal blocks for robust field wiring
 - **Expansion Headers**: Multi-pin headers for additional modules and peripheral connections
 
 ### Wireless Connectivity
+
 - **ESP8266 Wi-Fi Module**: AI-Thinker ESP8266MOD running at 2.4 GHz for wireless data transmission
 - **IoT Ready**: Direct integration with cloud platforms, MQTT brokers, and local networks
 - **OTA Capability**: Supports over-the-air firmware updates via Wi-Fi
 
 ### Processing Power
+
 - **ATmega2560 Microcontroller**: High-pin-count AVR MCU handling real-time signal processing, control logic, and peripheral management
 - **Dual-MCU Architecture**: ESP8266 handles Wi-Fi/cloud communication while ATmega2560 manages I/O and control
 - **Crystal Oscillator**: External crystal for precise timing and reliable operation
 
 ### Power Supply
+
 - **Handmade SMPS**: Custom-designed switched-mode power supply built directly on the PCB
   - Buck converter topology with power inductor (330µH)
   - Large bulk capacitors (680µF / 35V) for energy storage and filtering
@@ -58,6 +62,7 @@ Designed and developed an **industrial-grade IoT controller kit** intended as a 
 ### Hardware Architecture
 
 **PCB Design:**
+
 - Single-board integration of power, processing, and I/O functions
 - Compact layout optimized for industrial enclosure mounting
 - Clearly labeled board silkscreen for easy field assembly and maintenance
@@ -65,15 +70,16 @@ Designed and developed an **industrial-grade IoT controller kit** intended as a 
 
 **Core Components:**
 
-| Component | Part | Role |
-|---|---|---|
-| Wi-Fi Module | ESP8266MOD (AI-Thinker) | Wireless connectivity & IoT communication |
-| Microcontroller | ATmega2560 | Real-time I/O control & signal processing |
-| Power Inductor | 330µH | SMPS energy storage element |
-| Bulk Capacitor | 680µF / 35V | Input filtering & energy reservoir |
-| Schottky Diode | SS34 | SMPS rectification & protection |
+| Component       | Part                    | Role                                      |
+| --------------- | ----------------------- | ----------------------------------------- |
+| Wi-Fi Module    | ESP8266MOD (AI-Thinker) | Wireless connectivity & IoT communication |
+| Microcontroller | ATmega2560              | Real-time I/O control & signal processing |
+| Power Inductor  | 330µH                   | SMPS energy storage element               |
+| Bulk Capacitor  | 680µF / 35V             | Input filtering & energy reservoir        |
+| Schottky Diode  | SS34                    | SMPS rectification & protection           |
 
 **I/O Capabilities:**
+
 - Screw terminal blocks along the left and bottom edge for analog signal wiring
 - Pin headers on the right side for digital expansion and module stacking
 - Push-button switches for local user input and reset control
@@ -92,6 +98,7 @@ The on-board SMPS is a key design element, replacing a bulky external power bric
 ### Dual-MCU Communication
 
 The ESP8266 and ATmega2560 communicate over a serial (UART) link:
+
 - ATmega2560 handles all real-time I/O operations, sensor reading, and actuator control
 - ESP8266 receives processed data from ATmega2560 and forwards it to the cloud or receives remote commands to pass back
 - This separation of concerns ensures reliable real-time performance alongside robust wireless connectivity
@@ -111,22 +118,26 @@ The ESP8266 and ATmega2560 communicate over a serial (UART) link:
 ## Technologies & Tools
 
 **Hardware Design:**
+
 - PCB design and layout (schematic capture, routing)
 - Switched-mode power supply design and component selection
 - Signal integrity considerations for mixed analog/digital board
 
 **Hardware Components:**
+
 - ESP8266MOD (AI-Thinker) — 802.11 b/g/n Wi-Fi SoC
 - ATmega2560 — 8-bit AVR microcontroller, 256KB Flash, 8KB SRAM
 - Custom SMPS: 330µH inductor, 680µF/35V capacitor, SS34 Schottky diodes
 - Industrial screw terminal blocks and expansion headers
 
 **Software:**
+
 - Arduino / AVR-GCC for ATmega2560 firmware
 - Arduino ESP8266 core / AT firmware for Wi-Fi communication
 - MQTT / HTTP protocols for IoT cloud integration
 
 **Manufacturing:**
+
 - Full PCB assembly (PCBA) completed in China
 - SMD and through-hole components professionally soldered
 
@@ -138,4 +149,4 @@ The ESP8266 and ATmega2560 communicate over a serial (UART) link:
 ✅ Built a custom SMPS directly on-board, eliminating the need for external power supplies  
 ✅ Integrated dual-MCU architecture balancing real-time control with wireless connectivity  
 ✅ Supported both analog and digital signal interfacing for versatile industrial use  
-✅ Achieved professional-grade assembly quality through China manufacturing  
+✅ Achieved professional-grade assembly quality through China manufacturing
