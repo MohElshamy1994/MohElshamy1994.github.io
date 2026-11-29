@@ -244,6 +244,41 @@ v0.2 works through the review list I kept on the v0.1 schematics. Each item on t
     Right pod v0.1: the isolated high-voltage zone with the two electrodes, the storage capacitor and the transformer.
 </div>
 
+## Firmware
+
+I designed and wrote the production firmware for the collar: an Arm Cortex-M system running a real-time operating system, taken from first board bring-up to a field-tested product. The collar receives fence boundaries over a long-range, low-power radio link, keeps the animal inside with directional audio cues and a mild electric stimulus, enforces animal-welfare limits that survive power loss, and reports positions and events to a cloud platform through a compact binary protocol.
+
+It comes to about **15,000 lines of C across 75 source files**, backed by **21 PC-side test programs** and **19 bench projects** for the individual peripherals. Every feature was verified on real hardware in the field before moving on.
+
+### What the Firmware Does
+
+- **Fences over the air.** Fence polygons arrive in fragments over a low-bandwidth radio link, are checksum- and hash-verified, cached in flash and activated by command. The collar and the server compute the same canonical encoding and fingerprint for every fence, checked byte for byte against the server team's test fixtures.
+- **A real-time welfare state machine.** Silent buffer band → escalating directional sound (the ear is chosen from the compass heading and the fence geometry) → a single stimulus → cooldown → lockout. The cue stops the moment the animal turns back, crosses back inside, or GPS quality drops. The escalation length adapts to the animal's speed, and a corner-proof "facing" test uses the gradient of the signed distance field rather than a single edge normal.
+- **Hard safety limits.** A minimum gap between stimuli, a per-escape cap, and daily caps on both stimuli and escapes, held in a flash-backed ledger with a rolling 24-hour window. Each stimulus is written to flash before it is delivered, so a power loss can only over-count, never under-count. A new fence stays silent until the animal has first been seen inside it, and everything freezes on unreliable GPS.
+- **No lost messages.** A persistent store-and-forward outbox keeps every event until the network confirms it. It survives reboots, re-prioritises on every send turn (critical first, then newest), refreshes each event's age at every transmit, and notices when nobody is listening so it stops wasting battery out of coverage.
+- **Platform integration.** Boot identity, armed and recovered events, full breach-episode telemetry (begin, per-cue audit events, report, lockout), position reports whose cadence follows the animal's state, command results backed by a journal that makes retried commands idempotent, and four remote controls: clear, pause, resume and emergency stop. The emergency stop silences the collar within one control tick, before any bookkeeping.
+- **Self-healing.** A radio watchdog catches a silent transceiver hang that no error path reports and reboots into fully persisted state. A multi-day unattended soak test ran clean afterwards.
+
+### Hardware Integration
+
+I brought up each peripheral in its own bench project first, then folded it into the production firmware behind the same driver: the radio module, a GNSS receiver driven through its binary protocol with runtime baud negotiation, a 9-axis inertial and compass sensor for heading and motion gating, a battery charger with built-in telemetry, an environmental sensor and I/O expander, on-board flash storage with a USB mass-storage mode, audio transducers and a vibration motor on PWM and GPIO, and two generations of the high-voltage stimulus circuit.
+
+### How I Work
+
+- **Pure-C core, tested on the PC.** The welfare engine, fence geometry, outbox, pulse ledger, command journal, message codecs and link framing are plain C modules with no RTOS dependency, covered by 21 host test programs (about 2,500 lines). Wire formats are checked against the server team's fixture files, so both sides agree before anything is flashed.
+- **One change at a time, hardware-verified.** Every step has a written plan, a copy-paste test runbook and a logbook entry recording what was proved and what went wrong. The logbook is written for non-specialists so the project can be handed over.
+- **Realistic about the spec.** The protocol was specified for a different microcontroller family. I mapped each vendor-specific concept onto our platform, raised impossible or contradictory requirements with the protocol owner together with a workable alternative, and kept the wire bytes identical.
+- **Root-cause debugging in the field.** A whole-system freeze traced to blocking debug logging. Dead downlinks traced to a single radio receive-timing setting. A charger that would not charge traced to a wrong resistor value by measuring a bias voltage. A "dead" sensor traced to a build configuration that had lost its board definition. Each fix came with a test that would catch the problem again.
+- **Going below the application when needed.** I patched the operating system's LoRaWAN layer to expose the network-acknowledgement flag the stack received but discarded, so per-message confirmation could be implemented correctly.
+
+### Current Work: A Two-Controller Collar
+
+In the next hardware generation the right pod gets its own microcontroller, linked to the left pod by a short serial cable. I designed the link between them: a framed, CRC-protected serial protocol in which the left pod remains the only decision-maker and the right pod carries out sound, motor and stimulus commands under its own independent safety rules (outputs low at reset, a hardware-timed maximum on-time, idempotent stimulus commands, a dead-man timeout and a watchdog). The link is bench-proven between the two controllers; the command set is specified and being implemented.
+
+### Firmware Skills
+
+Embedded C · real-time operating systems · Arm Cortex-M · LoRaWAN Class A · binary protocol design and byte-exact codecs · GNSS integration · IMU data as a control input · SPI, I²C and UART drivers · devicetree-based board configuration · flash persistence · BLE for a live field dashboard · host-side unit testing of embedded logic · hardware bring-up and bench measurement · safety-critical state machines · technical writing for mixed audiences · Git
+
 ## Where the Design Is Heading
 
 Later revisions move from the pre-certified module to a design that can also reach satellites:
