@@ -2,7 +2,7 @@
 layout: page
 title: Virtual Fence Livestock Collar
 description: Solar-powered two-pod collar that keeps cattle inside virtual boundaries, with LoRaWAN, GNSS and an on-collar stimulus module
-img: assets/img/vf-collar/v02/left-top.jpg
+img: assets/img/vf-collar/v021/left-top.jpg
 importance: 2
 category: featured
 related_publications: false
@@ -16,14 +16,14 @@ The main engineering challenge is connectivity: Southwestern rangelands often ha
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/vf-collar/v02/left-top.jpg" title="Left pod v0.2: electronics" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.liquid loading="eager" path="assets/img/vf-collar/v021/left-top.jpg" title="Left pod v0.2.1: electronics" class="img-fluid rounded z-depth-1" zoomable=true %}
     </div>
     <div class="col-sm mt-3 mt-md-0">
         {% include figure.liquid loading="eager" path="assets/img/vf-collar/v02/right-top.jpg" title="Right pod v0.2: stimulus" class="img-fluid rounded z-depth-1" zoomable=true %}
     </div>
 </div>
 <div class="caption">
-    Revision v0.2. Left: the electronics pod with GNSS, MCU and LoRa radio. Right: the stimulus pod with the high-voltage pulse generator. Click any image to enlarge it.
+    The working pair: left pod v0.2.1 (electronics, with GNSS, MCU and LoRa radio) and right pod v0.2 (stimulus, with the high-voltage pulse generator). Click any image to enlarge it.
 </div>
 
 ## System Architecture
@@ -45,14 +45,15 @@ The collar is split into two pods, left and right, that mount on the collar stra
 
 ### Left Pod: Electronics
 
-|                     |                                                                                        |
-| ------------------- | -------------------------------------------------------------------------------------- |
-| **MCU + LoRa**      | RAKwireless RAK4630 (nRF52840 + SX1262): BLE and LoRaWAN                               |
-| **Positioning**     | u-blox SAM-M10Q GNSS module with integrated patch antenna                              |
-| **Sensors**         | BNO086 9-axis IMU, LIS2DH12 accelerometer, TMP112 temperature sensor                   |
-| **Power**           | Solar input, BQ25628E Li-ion charger, 3.3 V buck-boost converter, LP5907 low-noise LDO |
-| **Storage and I/O** | 2 Gb SPI NAND flash (W25N02KV), MCP23017 I/O expander, status LEDs, reed switch        |
-| **Interfaces**      | USB-C with ESD protection and a common-mode filter, Tag-Connect TC2030 SWD, NFC port   |
+|                 |                                                                                                         |
+| --------------- | ------------------------------------------------------------------------------------------------------- |
+| **MCU + LoRa**  | RAKwireless RAK4630 (nRF52840 + SX1262): BLE and LoRaWAN                                                |
+| **Positioning** | u-blox SAM-M10Q GNSS module with integrated patch antenna                                               |
+| **Sensors**     | BNO086 9-axis IMU, LIS2DH12 accelerometer; TMP112 temperature sensor up to v0.2                         |
+| **Power**       | Solar input, BQ25628E Li-ion charger, 3.3 V buck-boost converter, LP5907 low-noise LDO                  |
+| **Storage**     | 2 Gb SPI NAND (W25N02KV) up to v0.2; 4 Gb SLC SD NAND with a built-in controller (MKDV4GCL) from v0.2.1 |
+| **I/O**         | MCP23017 I/O expander, status LEDs, reed switch                                                         |
+| **Interfaces**  | USB-C with ESD protection and a common-mode filter, Tag-Connect TC2030 SWD, NFC port                    |
 
 ### Right Pod: Stimulus
 
@@ -76,15 +77,60 @@ The collar is split into two pods, left and right, that mount on the collar stra
 
 ## Hardware Revisions
 
-Both revisions use the RAKwireless **RAK4630**, a pre-certified module, to get a complete collar working quickly. Each pod is a 60 x 90 mm, 4-layer board designed in Altium Designer.
+All revisions so far use the RAKwireless **RAK4630**, a pre-certified module, to get a complete collar working quickly. Each pod is a 60 x 90 mm, 4-layer board designed in Altium Designer. Left pod v0.2.1 with right pod v0.2 is the working pair.
 
-|                           | v0.1                                          | v0.2                                            |
-| ------------------------- | --------------------------------------------- | ----------------------------------------------- |
-| **Left pod**              | 130 components (118 top, 12 bottom), 101 nets | 125 components (117 top, 8 bottom), 85 nets     |
-| **Right pod**             | 45 components (23 top, 22 bottom), 25 nets    | 47 components (43 top, 4 bottom), 24 nets       |
-| **Pod-to-pod connectors** | 5-pin and 4-pin wire-to-board                 | 2 x 5 and 2 x 2 wire-to-board, easier to source |
-| **Assembly**              | No fiducials                                  | Four stencil fiducials on each pod              |
-| **Pin headers**           | 2-, 4- and 6-pin headers                      | Removed                                         |
+|                           | v0.1                            | v0.2                                            | v0.2.1                        |
+| ------------------------- | ------------------------------- | ----------------------------------------------- | ----------------------------- |
+| **Left pod**              | 130 parts (12 bottom), 101 nets | 125 parts (8 bottom), 85 nets                   | 132 parts (4 bottom), 88 nets |
+| **Right pod**             | 45 parts (22 bottom), 25 nets   | 47 parts (4 bottom), 24 nets                    | Uses right pod v0.2           |
+| **Data storage**          | 2 Gb SPI NAND                   | 2 Gb SPI NAND                                   | 4 Gb SLC SD NAND              |
+| **Pod-to-pod connectors** | 5-pin and 4-pin wire-to-board   | 2 x 5 and 2 x 2 wire-to-board, easier to source | Same as v0.2                  |
+| **Assembly**              | No fiducials                    | Stencil fiducials on each pod                   | Stencil fiducials             |
+| **Pin headers**           | 2-, 4- and 6-pin headers        | Removed                                         | Removed                       |
+
+### v0.2.1: Working Collar
+
+Left pod v0.2.1 runs with the v0.2 right pod as a working collar. It is a focused update of the v0.2 left pod:
+
+- **Data storage:** the 2 Gb SPI NAND replaced with a 4 Gb SLC SD NAND, a managed flash with its own controller for error correction and wear levelling.
+- **USB-C:** 5.1 kΩ pull-downs on both CC pins, so USB-C chargers detect the pod as a power sink.
+- **USB filtering:** the common-mode choke changed to a Murata DLW31SN900SQ2L, as planned in the review notes.
+- **Simplification:** the separate TMP112 temperature sensor removed, and the last passives moved off the bottom side, which now carries only the four connectors.
+- **Bring-up notes for the next spin:** one resistor with the wrong part number in the assembly BOM, and a reversed battery connector.
+
+<div class="row">
+    <div class="col-sm-4 mt-3 mt-md-0">
+        {% include figure.liquid loading="lazy" path="assets/img/vf-collar/v021/left-top.jpg" title="Left pod v0.2.1, top" class="img-fluid rounded z-depth-1" zoomable=true %}
+    </div>
+    <div class="col-sm-4 mt-3 mt-md-0">
+        {% include figure.liquid loading="lazy" path="assets/img/vf-collar/v021/left-iso.jpg" title="Left pod v0.2.1, 3D view" class="img-fluid rounded z-depth-1" zoomable=true %}
+    </div>
+    <div class="col-sm-4 mt-3 mt-md-0">
+        {% include figure.liquid loading="lazy" path="assets/img/vf-collar/v021/left-bottom.jpg" title="Left pod v0.2.1, bottom" class="img-fluid rounded z-depth-1" zoomable=true %}
+    </div>
+</div>
+
+<div class="caption">
+    Left pod v0.2.1: top, 3D view and bottom. The SD NAND sits below the RAK4630, next to the LORA label.
+</div>
+
+<details>
+<summary><b>Show all four copper layers</b></summary>
+<div class="row">
+    <div class="col-6 col-md-3 mt-3">
+        {% include figure.liquid loading="lazy" path="assets/img/vf-collar/v021/left-L1.jpg" title="Left pod v0.2.1 L1" class="img-fluid rounded z-depth-1" zoomable=true caption="<b>L1 · Signal (top).</b> Components and most of the routing." %}
+    </div>
+    <div class="col-6 col-md-3 mt-3">
+        {% include figure.liquid loading="lazy" path="assets/img/vf-collar/v021/left-L2.jpg" title="Left pod v0.2.1 L2" class="img-fluid rounded z-depth-1" zoomable=true caption="<b>L2 · Ground.</b> Solid reference plane." %}
+    </div>
+    <div class="col-6 col-md-3 mt-3">
+        {% include figure.liquid loading="lazy" path="assets/img/vf-collar/v021/left-L3.jpg" title="Left pod v0.2.1 L3" class="img-fluid rounded z-depth-1" zoomable=true caption="<b>L3 · Power.</b> Supply plane." %}
+    </div>
+    <div class="col-6 col-md-3 mt-3">
+        {% include figure.liquid loading="lazy" path="assets/img/vf-collar/v021/left-L4.jpg" title="Left pod v0.2.1 L4" class="img-fluid rounded z-depth-1" zoomable=true caption="<b>L4 · Signal (bottom).</b> Power and signal routing." %}
+    </div>
+</div>
+</details>
 
 ### v0.2: Second Revision
 
