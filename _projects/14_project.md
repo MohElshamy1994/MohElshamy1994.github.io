@@ -39,13 +39,13 @@ Designed and built an **IoT-enabled high-power switching controller** capable of
 
 ## Hardware Architecture
 
-| Block | Implementation |
-|---|---|
-| Wi-Fi Controller | NodeMCU (ESP8266) — HTTP / MQTT remote switching |
-| Relay | SONCE SRD-05VDC-SL-C — isolated mechanical switch |
-| Isolation | Optocoupler / transistor array — high-voltage control isolation |
-| Power | AC-DC converter modules — per-channel galvanic isolation |
-| Outputs | High-current screw terminals — direct industrial load connection |
+| Block            | Implementation                                                   |
+| ---------------- | ---------------------------------------------------------------- |
+| Wi-Fi Controller | NodeMCU (ESP8266) — HTTP / MQTT remote switching                 |
+| Relay            | SONCE SRD-05VDC-SL-C — isolated mechanical switch                |
+| Isolation        | Optocoupler / transistor array — high-voltage control isolation  |
+| Power            | AC-DC converter modules — per-channel galvanic isolation         |
+| Outputs          | High-current screw terminals — direct industrial load connection |
 
 ---
 
@@ -64,4 +64,4 @@ Designed and built an **IoT-enabled high-power switching controller** capable of
 ✅ Built a Wi-Fi controlled multi-channel high-power switching system  
 ✅ Implemented galvanic isolation via optocouplers and AC-DC converters  
 ✅ Validated live with an industrial contactor under real load  
-✅ Compact single-board design integrating control, isolation, and power  
+✅ Compact single-board design integrating control, isolation, and power

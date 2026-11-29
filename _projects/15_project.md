@@ -46,17 +46,17 @@ Designed a **parallel analog PID controller educational kit** for the Faculty of
 
 ## Hardware Architecture
 
-| Block | Implementation |
-|---|---|
-| Setpoint (SP) | Potentiometer-set reference input |
-| Proportional (P) | Analog op-amp stage with trim pot gain adjustment |
-| Integral (I) | Analog integrator stage with trim pot time constant |
-| Derivative (D) | Analog differentiator stage with trim pot tuning |
-| Feedback (FB) | Sensor feedback conditioning and summation |
-| Error | Error signal computation and visual indicator |
-| C.S | Current sensing for load monitoring |
-| Driver | Motor/actuator driver stage for plant control |
-| Companion Kit | Position & Speed Control board — Motor + Encoder interfaces |
+| Block            | Implementation                                              |
+| ---------------- | ----------------------------------------------------------- |
+| Setpoint (SP)    | Potentiometer-set reference input                           |
+| Proportional (P) | Analog op-amp stage with trim pot gain adjustment           |
+| Integral (I)     | Analog integrator stage with trim pot time constant         |
+| Derivative (D)   | Analog differentiator stage with trim pot tuning            |
+| Feedback (FB)    | Sensor feedback conditioning and summation                  |
+| Error            | Error signal computation and visual indicator               |
+| C.S              | Current sensing for load monitoring                         |
+| Driver           | Motor/actuator driver stage for plant control               |
+| Companion Kit    | Position & Speed Control board — Motor + Encoder interfaces |
 
 ---
 
@@ -75,4 +75,4 @@ Designed a **parallel analog PID controller educational kit** for the Faculty of
 ✅ Hardware-adjustable P, I, D gains for real-time closed-loop experimentation  
 ✅ Integrated current sensing and motor driver on a single board  
 ✅ Designed companion Position & Speed Control Kit for motor/encoder experiments  
-✅ Manufactured and delivered to Menoufia University Faculty of Engineering  
+✅ Manufactured and delivered to Menoufia University Faculty of Engineering

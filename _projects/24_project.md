@@ -25,12 +25,12 @@ Designed a **universal embedded systems learning kit** to simplify and accelerat
 
 ## Supported Microcontroller Families
 
-| Platform | Interface |
-|---|---|
+| Platform    | Interface                                  |
+| ----------- | ------------------------------------------ |
 | **Arduino** | Arduino Mega (ATmega2560) mounted on-board |
-| **AVR** | DIP socket — ATmega8/16/32 compatible |
-| **PIC** | DIP socket — PIC16F/PIC18F compatible |
-| **ARM** | Header connector for ARM module |
+| **AVR**     | DIP socket — ATmega8/16/32 compatible      |
+| **PIC**     | DIP socket — PIC16F/PIC18F compatible      |
+| **ARM**     | Header connector for ARM module            |
 
 ---
 
@@ -82,4 +82,4 @@ The kit covers the full embedded systems curriculum:
 ✅ Robot chassis enables motion and robotics experiments beyond standard peripherals  
 ✅ Ultrasonic sensor on servo enables scanning and obstacle detection projects  
 ✅ Breadboard area allows custom circuit extensions for advanced experiments  
-✅ Simplifies embedded learning — plug in your MCU and start coding immediately  
+✅ Simplifies embedded learning — plug in your MCU and start coding immediately

@@ -29,6 +29,7 @@ Designed and developed a comprehensive **automotive-grade telematics device** fo
 ## Key Features & Functionality
 
 ### Driver Behavior Monitoring
+
 - **Harsh Braking Detection**: Real-time monitoring and logging of sudden braking events
 - **Harsh Turning Detection**: Analysis of aggressive cornering and lane changes
 - **Acceleration Patterns**: Tracking of rapid acceleration and aggressive driving behaviors
@@ -36,12 +37,14 @@ Designed and developed a comprehensive **automotive-grade telematics device** fo
 - **Behavioral Analytics**: Comprehensive data collection for driver performance assessment
 
 ### Vehicle Tracking & Diagnostics
+
 - **Real-time GPS Tracking**: Precise location monitoring with high update rates
 - **OBD-II Integration**: Full vehicle diagnostics and fault code reading
 - **Self-Diagnostics**: Continuous health monitoring of the telematics device itself
 - **Data Logging**: Comprehensive event logging with timestamp and location data
 
 ### Communication & Data Transmission
+
 - **Multi-band Connectivity**: GSM/GPRS/5G support for reliable data transmission
 - **Wireless Connectivity**: Wi-Fi and Bluetooth support for local communication and device configuration
 - **Secure Server Communication**: Encrypted data transmission to police central servers
@@ -49,6 +52,7 @@ Designed and developed a comprehensive **automotive-grade telematics device** fo
 - **Data Synchronization**: Automatic data upload with retry mechanisms
 
 ### System Integration
+
 - **Extensive I/O Capabilities**: Multiple digital and analog inputs/outputs
 - **Device Control**: Interface with existing vehicle systems and new installations
 - **Modular Design**: Expandable architecture for future feature additions
@@ -59,22 +63,25 @@ Designed and developed a comprehensive **automotive-grade telematics device** fo
 ### Hardware Architecture
 
 **PCB Design:**
+
 - **Multi-layer Design**: 6-layer PCB using Altium Designer
 - **High-Density Layout**: Optimized component placement for compact form factor
 - **Power Distribution**: Dedicated power planes for clean power delivery
 - **Signal Integrity**: Controlled impedance routing for high-speed signals
 
 **Core Components:**
+
 - **Main Microcontroller**: ESP32 System on Chip (SoC) featuring dual-core 32-bit Tensilica LX6 processor running at up to 240 MHz, with integrated Wi-Fi (802.11 b/g/n) and Bluetooth 4.2/5 (LE) connectivity
 - **Cellular Communication Module**: Quectel EC200U based on Unisoc UIS8910DM SoC with integrated ARM-based processor core (programmed with MicroPython) for GSM/GPRS/5G connectivity
-- **Communication Modules**: 
+- **Communication Modules**:
   - GPS module (NEO-6M or equivalent) with external antenna support
-- **Interfaces**: 
+- **Interfaces**:
   - CAN bus transceiver for OBD-II communication
   - Multiple UART, I2C, and SPI interfaces
   - GPIO expansion for device control
 
 **Power Management:**
+
 - **Wide Input Range**: 9-36V DC automotive input with reverse polarity, ESD, surge current, and overvoltage protection, with auto-run when car is on and auto-sleep when car is off
 - **Efficient Conversion**: Buck converter for main power, LDO regulators for sensitive circuits
 - **Power Monitoring**: Real-time current and voltage monitoring
@@ -109,6 +116,7 @@ The extreme temperatures in the UAE (reaching 50°C+ ambient, with vehicle inter
    - Material selection for thermal properties
 
 **Results Achieved:**
+
 - Successfully operated in ambient temperatures up to 55°C
 - Maintained component temperatures within safe operating limits
 - Zero thermal-related failures in field deployment
@@ -143,16 +151,19 @@ The project underwent multiple design iterations to optimize performance, reliab
 </div>
 
 ### Version 1 (V1) - Initial Prototype
+
 - Proof of concept implementation
 - Basic functionality validation
 - Initial thermal considerations
 
 ### Version 2 (V2) - Enhanced Layout
+
 - Improved component placement
 - Enhanced thermal management
 - Better EMI performance
 
 ### Version 3 (V3) - Optimized Design
+
 - Refined power distribution
 - Optimized signal routing
 - Enhanced reliability features
@@ -174,6 +185,7 @@ A significant architectural upgrade introducing external SMA antenna connectors,
 </div>
 
 **Key upgrades in V4:**
+
 - **External SMA antenna connectors** for GPS and cellular — improved signal performance and flexibility
 - **Quectel EC200UEU** cellular module replacing the previous module
 - **USB-C** port for power and firmware interface
@@ -192,6 +204,7 @@ A significant architectural upgrade introducing external SMA antenna connectors,
 </div>
 
 ### Final Version (FV) - Production Ready
+
 - Production-optimized layout
 - Comprehensive testing validation
 - Manufacturing-ready design
@@ -226,6 +239,7 @@ A significant architectural upgrade introducing external SMA antenna connectors,
 ## Results & Deployment
 
 ### Performance Metrics
+
 - **Deployment Scale**: Successfully deployed in 500+ police vehicles
 - **Uptime**: 99.9% system availability
 - **GPS Accuracy**: <5 meters positioning accuracy
@@ -233,12 +247,14 @@ A significant architectural upgrade introducing external SMA antenna connectors,
 - **Temperature Range**: Operates reliably from -40°C to +85°C (tested up to 55°C ambient)
 
 ### Testing & Validation
+
 - **Automotive EMC Testing**: Passed all automotive electromagnetic compatibility standards
 - **Environmental Testing**: Validated in extreme temperature and humidity conditions
 - **Vibration Testing**: Passed automotive vibration standards (ISO 16750)
 - **Field Testing**: Extensive real-world deployment validation
 
 ### Impact
+
 - Enhanced fleet management capabilities for law enforcement
 - Improved driver safety through behavior monitoring
 - Real-time vehicle diagnostics reducing maintenance costs
@@ -247,12 +263,14 @@ A significant architectural upgrade introducing external SMA antenna connectors,
 ## Technologies & Tools
 
 **Hardware Design:**
+
 - Altium Designer (PCB design and layout)
 - PDN analyzer in Altium Designer
 - Thermal simulation tools
 - Signal integrity analysis
 
 **Hardware Components:**
+
 - ESP32 SoC (dual-core Tensilica LX6 processor with integrated Wi-Fi and Bluetooth)
 - Quectel EC200U cellular module (Unisoc UIS8910DM SoC with ARM-based processor)
 - GPS receiver modules
@@ -260,6 +278,7 @@ A significant architectural upgrade introducing external SMA antenna connectors,
 - Automotive-grade power management ICs
 
 **Software:**
+
 - Embedded C programming (ESP32)
 - MicroPython (Quectel EC200U)
 - FreeRTOS real-time operating system
@@ -267,6 +286,7 @@ A significant architectural upgrade introducing external SMA antenna connectors,
 - Secure communication protocols
 
 **Testing Equipment:**
+
 - Oscilloscopes and logic analyzers
 - Spectrum analyzers for EMI testing
 - Environmental chambers for thermal testing

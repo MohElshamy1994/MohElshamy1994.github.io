@@ -35,6 +35,7 @@ Both implementations share the same modular code architecture and were validated
 ## Implementation 1 — Hardware in the Loop (MATLAB PID)
 
 In this mode, **MATLAB runs the PID control loop**:
+
 - Arduino reads encoder counts via hardware interrupts and sends speed over serial to MATLAB
 - MATLAB computes the PID output at each timestep and sends the PWM duty cycle back to Arduino
 - Arduino drives the motor via the Cytron MDD10A based on the received PWM value
@@ -59,6 +60,7 @@ This allows fast gain tuning (Kp, Ki, Kd) and instant step response visualizatio
 ## Implementation 2 — Standalone Arduino PID
 
 In this mode, **the full PID algorithm runs on the Arduino**:
+
 - Encoder speed measured locally using hardware interrupt-driven quadrature counting
 - PID computation (P + I + D terms) executed in a fixed-period timer interrupt
 - PWM output sent directly to the Cytron MDD10A motor driver
@@ -89,26 +91,26 @@ Encoder speed: quadrature A/B phase signals read via hardware interrupts, counts
 
 ## Hardware Setup
 
-| Component | Role |
-|---|---|
-| Arduino Mega | Encoder reading, PWM output; PID host in standalone mode |
-| Cytron MDD10A | Dual-channel 10A DC motor driver — bidirectional PWM drive |
-| DC Geared Motor | Controlled plant |
-| Quadrature Encoder | Speed feedback via hardware interrupts |
-| PC + MATLAB | HIL mode only — PID computation and real-time plotting |
-| External Power Supply | Separate motor power rail |
+| Component             | Role                                                       |
+| --------------------- | ---------------------------------------------------------- |
+| Arduino Mega          | Encoder reading, PWM output; PID host in standalone mode   |
+| Cytron MDD10A         | Dual-channel 10A DC motor driver — bidirectional PWM drive |
+| DC Geared Motor       | Controlled plant                                           |
+| Quadrature Encoder    | Speed feedback via hardware interrupts                     |
+| PC + MATLAB           | HIL mode only — PID computation and real-time plotting     |
+| External Power Supply | Separate motor power rail                                  |
 
 ---
 
 ## Results
 
-| Metric | HIL (MATLAB PID) | Standalone (Arduino PID) |
-|---|---|---|
-| Step response overshoot | Low | ~2.5% |
-| Settling time | Fast | ~3 seconds |
-| Steady-state error | Near zero | Near zero |
-| Multi-setpoint tracking | ✅ Validated | ✅ Validated |
-| PC required at runtime | Yes (MATLAB) | No — fully autonomous |
+| Metric                  | HIL (MATLAB PID) | Standalone (Arduino PID) |
+| ----------------------- | ---------------- | ------------------------ |
+| Step response overshoot | Low              | ~2.5%                    |
+| Settling time           | Fast             | ~3 seconds               |
+| Steady-state error      | Near zero        | Near zero                |
+| Multi-setpoint tracking | ✅ Validated     | ✅ Validated             |
+| PC required at runtime  | Yes (MATLAB)     | No — fully autonomous    |
 
 ---
 
@@ -119,4 +121,4 @@ Encoder speed: quadrature A/B phase signals read via hardware interrupts, counts
 ✅ Interrupt-driven quadrature encoder for accurate real-time speed feedback  
 ✅ Anti-windup protection for stable control across setpoint changes  
 ✅ Clean step response with minimal overshoot and near-zero steady-state error  
-✅ Modular, reusable architecture applicable to any DC motor control application  
+✅ Modular, reusable architecture applicable to any DC motor control application

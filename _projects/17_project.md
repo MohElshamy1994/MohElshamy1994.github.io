@@ -42,14 +42,14 @@ Designed and built a **200W pure sine wave inverter** converting 12V DC (battery
 
 ## Hardware Architecture
 
-| Block | Implementation |
-|---|---|
-| DC Input | 12V battery (automotive / sealed lead-acid) |
-| SPWM Generation | Microcontroller — sinusoidal PWM signal generation at 50Hz |
-| Power Stage | MOSFET H-bridge — high-frequency switching of DC input |
-| Transformer | Step-up transformer — low-voltage switched AC → 220V AC output |
-| Output Filter | LC filter — smooths SPWM switching into clean sine wave |
-| Verification | UNI-T oscilloscope — waveform capture and frequency confirmation |
+| Block           | Implementation                                                   |
+| --------------- | ---------------------------------------------------------------- |
+| DC Input        | 12V battery (automotive / sealed lead-acid)                      |
+| SPWM Generation | Microcontroller — sinusoidal PWM signal generation at 50Hz       |
+| Power Stage     | MOSFET H-bridge — high-frequency switching of DC input           |
+| Transformer     | Step-up transformer — low-voltage switched AC → 220V AC output   |
+| Output Filter   | LC filter — smooths SPWM switching into clean sine wave          |
+| Verification    | UNI-T oscilloscope — waveform capture and frequency confirmation |
 
 ---
 
@@ -68,4 +68,4 @@ Designed and built a **200W pure sine wave inverter** converting 12V DC (battery
 ✅ Verified clean sinusoidal output on an oscilloscope  
 ✅ Successfully powered multiple AC LED bulbs under full load  
 ✅ Implemented SPWM with correct dead-time to prevent shoot-through  
-✅ Achieved 200W output power rating  
+✅ Achieved 200W output power rating

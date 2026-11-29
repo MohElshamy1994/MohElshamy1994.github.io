@@ -100,14 +100,14 @@ Designed and deployed a **complete Wi-Fi home automation system** capable of con
 
 ## Hardware Architecture
 
-| Block | Implementation |
-|---|---|
-| Wi-Fi Controller | ESP8266 (Wemos D1 / NodeMCU) — HTTP/MQTT relay control |
-| Relay Driver | ULN2003 IC arrays — relay coil isolation and switching |
-| Relays | 16× blue relays — 250VAC / 10A rated per channel |
-| Power | SMPS — 5V/12V regulated rails for logic and relay coils |
-| Outputs | Screw terminal blocks — live/neutral circuit connections per channel |
-| Status | Green LEDs — per-channel visual confirmation |
+| Block            | Implementation                                                       |
+| ---------------- | -------------------------------------------------------------------- |
+| Wi-Fi Controller | ESP8266 (Wemos D1 / NodeMCU) — HTTP/MQTT relay control               |
+| Relay Driver     | ULN2003 IC arrays — relay coil isolation and switching               |
+| Relays           | 16× blue relays — 250VAC / 10A rated per channel                     |
+| Power            | SMPS — 5V/12V regulated rails for logic and relay coils              |
+| Outputs          | Screw terminal blocks — live/neutral circuit connections per channel |
+| Status           | Green LEDs — per-channel visual confirmation                         |
 
 ---
 
@@ -117,4 +117,4 @@ Designed and deployed a **complete Wi-Fi home automation system** capable of con
 ✅ Evolved from 8-channel prototype to 16-channel professional manufactured PCB  
 ✅ Successfully installed in wall electrical enclosure with full home circuit wiring  
 ✅ Controlled all home lighting and appliances via smartphone over Wi-Fi  
-✅ Three design iterations progressively improving reliability and installation quality  
+✅ Three design iterations progressively improving reliability and installation quality
