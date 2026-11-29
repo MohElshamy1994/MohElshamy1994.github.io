@@ -141,6 +141,11 @@ ninja.data = [{
           description: "AVR, PIC, Arduino and ARM teaching platform on a robot chassis.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/24_project/";
+            },},{id: "projects-virtual-fence-livestock-collar",
+          title: 'Virtual Fence Livestock Collar',
+          description: "Solar-powered GPS collar for cattle, built with NMSU&#39;s Precision Ranching team.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/25_project/";
             },},{id: "projects-zynq-7000-system-on-module",
           title: 'Zynq-7000 System-on-Module',
           description: "10-layer high-speed SoM: Zynq-7000, DDR3L, eMMC, Gigabit Ethernet, USB 2.0.",
