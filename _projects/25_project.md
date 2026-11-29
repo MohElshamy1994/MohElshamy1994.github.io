@@ -34,15 +34,6 @@ The collar is split into two pods, left and right, that mount on the collar stra
 - **Right pod (stimulus):** a high-voltage pulse generator for the electrical cue, plus a buzzer and a vibration motor for the audio and haptic cues.
 - **Pod-to-pod link:** a control cable carries the stimulus signals (boost enable, charge, trigger, voltage monitor) and the right-side buzzer and motor drives; a power cable carries battery and solar power.
 
-<div class="row justify-content-sm-center">
-    <div class="col-sm-11 mt-3 mt-md-0">
-        {% include figure.liquid loading="lazy" path="assets/img/vf-collar/v01/power-tree.jpg" title="Power tree" class="img-fluid rounded z-depth-1" zoomable=true %}
-    </div>
-</div>
-<div class="caption">
-    Power tree from the schematic: solar input and Li-ion charger, a 3.3 V buck-boost rail for the logic, and a peak and idle current budget for every load.
-</div>
-
 ### Left Pod: Electronics
 
 |                 |                                                                                                |
