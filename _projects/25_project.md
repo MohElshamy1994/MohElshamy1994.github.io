@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Virtual Fence Livestock Collar
-description: Solar-powered two-pod collar with LoRaWAN, GNSS and a high-voltage stimulus module: hardware and firmware.
+description: "Solar-powered two-pod collar with LoRaWAN, GNSS and a high-voltage stimulus module: hardware and firmware."
 img: assets/img/vf-collar/thumb.jpg
 importance: 2
 category: featured
