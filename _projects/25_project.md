@@ -132,6 +132,17 @@ Left pod v0.2.1 runs with the v0.2 right pod as a working collar. It is a focuse
     Collars with the v0.2-generation boards in the black 3D-printed enclosure. Each pod sits under its own solar panel, and the two pods are joined by a flexible neck that carries the pod-to-pod cables and the strap. Bottom left: the screwed-on bottom covers of one collar next to the solar side of another.
 </div>
 
+#### On the Animal
+
+<div class="row justify-content-center">
+    <div class="col-sm-6 mt-3 mt-md-0">
+        {% include figure.liquid loading="lazy" path="assets/img/vf-collar/photos/field-on-animal.jpg" title="Collar worn by a cow during field testing" class="img-fluid rounded z-depth-1" zoomable=true %}
+    </div>
+</div>
+<div class="caption">
+    A collar on a cow during field testing. One pod sits behind each ear, held by the strap and the green counterweight under the neck. This is the field deployment where the collar reached its 99% accuracy.
+</div>
+
 ### v0.2: Second Revision
 
 v0.2 works through the review list I kept on the v0.1 schematics. Each item on that list is marked done or deferred in the v0.2 schematics.
