@@ -138,9 +138,12 @@ Left pod v0.2.1 runs with the v0.2 right pod as a working collar. It is a focuse
     <div class="col-sm-6 mt-3 mt-md-0">
         {% include figure.liquid loading="lazy" path="assets/img/vf-collar/photos/field-on-animal.jpg" title="Collar worn by a cow during field testing" class="img-fluid rounded z-depth-1" zoomable=true %}
     </div>
+    <div class="col-sm-6 mt-3 mt-md-0">
+        {% include video.liquid path="assets/img/vf-collar/photos/cow-pulse-field-test.mp4" class="img-fluid rounded z-depth-1" controls=true %}
+    </div>
 </div>
 <div class="caption">
-    A collar on a cow during field testing. One pod sits behind each ear, held by the strap and the green counterweight under the neck. This is the field deployment where the collar reached its 99% accuracy.
+    Left: a collar on a cow during field testing. One pod sits behind each ear, held by the strap and the green counterweight under the neck. Right: field test video of a cow receiving the pulse as it reaches the virtual boundary. This is the field deployment where the collar reached its 99% accuracy.
 </div>
 
 ### v0.2: Second Revision
