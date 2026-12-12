@@ -1,0 +1,8 @@
+{% assign featured = site.projects | where: 'category', 'featured' | sort: 'importance' %}
+<div class="projects featured-projects">
+  <div class="row row-cols-1 row-cols-md-2">
+    {% for project in featured %}
+      {% include projects.liquid %}
+    {% endfor %}
+  </div>
+</div>
